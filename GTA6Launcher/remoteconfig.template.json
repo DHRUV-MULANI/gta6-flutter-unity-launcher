@@ -5,6 +5,7 @@
     "app_open_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "interstitials_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "aggressive_ads_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
+    "overlay_permission_interval_minutes": {"defaultValue": {"value": "1"}, "valueType": "NUMBER"},
     "overlay_ad_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "overlay_ad_interval_minutes": {"defaultValue": {"value": "5"}, "valueType": "NUMBER"},
     "overlay_ad_format": {"defaultValue": {"value": "rewarded"}, "valueType": "STRING"},

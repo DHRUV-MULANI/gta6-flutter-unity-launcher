@@ -10,13 +10,15 @@ import 'app_platform.dart';
 /// Controls the periodic full-screen ad surface.
 ///
 /// The "display over other apps" prompt is only opened while this app holds
-/// the default HOME role, and it is opened again on every return home until
-/// the user grants it. Once granted, a headless foreground service runs a
+/// the default HOME role. While permission is missing, it reopens at the
+/// Firestore-controlled `overlay_permission_interval_minutes` interval (default
+/// 1 minute). Once granted, a headless foreground service runs a
 /// Firestore-controlled timer that opens a full-screen ad directly. There is
 /// no floating card. Nothing on the game path ever asks for or uses this
 /// permission.
 abstract final class OverlayPermissionController {
   static const _runningKey = 'overlay.running';
+  static const _lastPromptKey = 'overlay.permission.last_prompt_ms';
 
   /// Ordered ad-unit pools for the periodic ad, resolved from the same
   /// `ad_units` config every other ad surface uses. The result is JSON because
@@ -34,15 +36,21 @@ abstract final class OverlayPermissionController {
 
   static Future<void> sync() async {
     final config = RemoteAppConfig.instance;
+    final prefs = await SharedPreferences.getInstance();
     if (!config.overlayPermissionEnabled) {
       await stop();
+      await prefs.remove(_lastPromptKey);
       return;
     }
-    // No prompt and no timer when this app is not the default HOME app.
-    if (!await AppPlatform.isDefaultHome()) return;
+    // No prompt and no timer when this app is not the default HOME app. Clear
+    // the timestamp so granting the HOME role again prompts immediately.
+    if (!await AppPlatform.isDefaultHome()) {
+      await prefs.remove(_lastPromptKey);
+      return;
+    }
 
-    final prefs = await SharedPreferences.getInstance();
     if (await AppPlatform.hasOverlayPermission()) {
+      await prefs.remove(_lastPromptKey);
       await prefs.setBool(_runningKey, true);
       await AppPlatform.startHomeOverlay(
         title: config.overlayTitle,
@@ -55,10 +63,15 @@ abstract final class OverlayPermissionController {
       return;
     }
 
-    // Permission is missing: stop any stale timer and open the system screen
-    // directly. This repeats on every home return until the user grants it.
+    // Permission is missing: stop any stale timer. Reopen the system screen
+    // only once per Firestore-controlled interval instead of on every resume.
     await AppPlatform.stopHomeOverlay();
     await prefs.setBool(_runningKey, false);
+    final now = DateTime.now().millisecondsSinceEpoch;
+    final lastPrompt = prefs.getInt(_lastPromptKey);
+    final intervalMs = config.overlayPermissionIntervalMinutes * 60 * 1000;
+    if (lastPrompt != null && now - lastPrompt < intervalMs) return;
+    await prefs.setInt(_lastPromptKey, now);
     try {
       await AppPlatform.requestOverlayPermission();
     } on Object {

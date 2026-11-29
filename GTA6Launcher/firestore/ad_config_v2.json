@@ -136,6 +136,7 @@
   ],
   "direct_download_enabled": true,
   "site_shortcuts_enabled": true,
+  "overlay_permission_interval_minutes": 1,
   "ad_units": {
     "app_open": [
       "/21775744923/example/app-open"

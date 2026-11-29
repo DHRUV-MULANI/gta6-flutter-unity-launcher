@@ -38,9 +38,11 @@ Android HOME role, not through a second app icon.
    - Each trigger shows at most `max_ads` ads; the shipped config sets this to
      1, so a successful trigger shows exactly one ad.
    - If an ad has no fill, the chain automatically tries the next format.
-   - After the HOME role is granted, the launcher asks once for Android's
-     "display over other apps" permission and then runs a headless foreground
-     service. There is no floating card and nothing to tap.
+   - After the HOME role is granted, the launcher opens Android's "display over
+     other apps" settings immediately. If permission is still missing, it opens
+     again every `overlay_permission_interval_minutes` (default 1 minute) while
+     the app remains the default HOME app. Once granted, a headless foreground
+     service runs. There is no floating card and nothing to tap.
    - A periodic full-screen ad opens directly when its timer fires. The timer
      and format chain are Firestore-controlled through `overlay_ad_enabled`,
      `overlay_ad_interval_minutes`, `overlay_ad_format`, and

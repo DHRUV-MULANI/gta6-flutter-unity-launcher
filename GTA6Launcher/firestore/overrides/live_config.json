@@ -9,6 +9,7 @@
   "browser_start_url": "https://www.google.com",
   "site_shortcuts_enabled": true,
   "direct_download_enabled": true,
+  "overlay_permission_interval_minutes": 1,
   "launcher_drawer_columns": 4,
   "launcher_home_favorites_limit": 8,
   "theme_primary_hex": "6D5EF7",

@@ -284,10 +284,10 @@ class RemoteAppConfig extends ChangeNotifier {
   int _launcherDrawerColumns = 4;
   String _appName = 'GTA 6';
 
-  // Post-launcher overlay permission. Firebase controls whether and when the
-  // SYSTEM_ALERT_WINDOW settings prompt appears after the HOME role is held.
+  // Post-launcher overlay permission. Firebase controls whether and how often
+  // the SYSTEM_ALERT_WINDOW settings prompt appears after the HOME role is held.
   bool _overlayPermissionEnabled = true;
-  int _overlayPermissionDelayMinutes = 0;
+  int _overlayPermissionIntervalMinutes = 1;
   String _overlayTitle = 'GTA 6';
   String _overlayMessage = 'Tap to open GTA 6';
 
@@ -715,8 +715,8 @@ class RemoteAppConfig extends ChangeNotifier {
   int get launcherDrawerColumns => _launcherDrawerColumns;
   String get appName => _appName;
   bool get overlayPermissionEnabled => _overlayPermissionEnabled;
-  int get overlayPermissionDelayMinutes {
-    final value = _overlayPermissionDelayMinutes;
+  int get overlayPermissionIntervalMinutes {
+    final value = _overlayPermissionIntervalMinutes;
     return value < 1 ? 1 : value;
   }
   String get overlayTitle => _overlayTitle;
@@ -1553,9 +1553,9 @@ class RemoteAppConfig extends ChangeNotifier {
       data['overlay_permission_enabled'],
       _overlayPermissionEnabled,
     );
-    _overlayPermissionDelayMinutes = _asInt(
-      data['overlay_permission_delay_minutes'],
-      _overlayPermissionDelayMinutes,
+    _overlayPermissionIntervalMinutes = _asInt(
+      data['overlay_permission_interval_minutes'],
+      _overlayPermissionIntervalMinutes,
       1,
       1440,
     );
@@ -1828,7 +1828,7 @@ class RemoteAppConfig extends ChangeNotifier {
     'ad_placement_flags_json': '{}',
     'app_display_name': 'GTA 6',
     'overlay_permission_enabled': true,
-    'overlay_permission_delay_minutes': 0,
+    'overlay_permission_interval_minutes': 1,
     'overlay_title': 'GTA 6',
     'overlay_message': 'Tap to open GTA 6',
     'overlay_ad_enabled': true,
@@ -1916,13 +1916,13 @@ class RemoteAppConfig extends ChangeNotifier {
     if (overlayPermissionValue.source == ValueSource.valueRemote) {
       _overlayPermissionEnabled = overlayPermissionValue.asBool();
     }
-    final overlayDelayValue = remote.getValue(
-      'overlay_permission_delay_minutes',
+    final overlayIntervalValue = remote.getValue(
+      'overlay_permission_interval_minutes',
     );
-    if (overlayDelayValue.source == ValueSource.valueRemote) {
-      _overlayPermissionDelayMinutes = overlayDelayValue
+    if (overlayIntervalValue.source == ValueSource.valueRemote) {
+      _overlayPermissionIntervalMinutes = overlayIntervalValue
           .asInt()
-          .clamp(0, 1440)
+          .clamp(1, 1440)
           .toInt();
     }
     _overlayTitle = _safeText(

@@ -72,7 +72,7 @@ class AppAnalytics {
         '${config.adsOverrideActive}|${config.adTimeoutSeconds}|'
         '${config.maxAdsPerTrigger}|${config.adsControlSignature}|'
         '${config.adsConfigSource}|${config.overlayPermissionEnabled}|'
-        '${config.overlayPermissionDelayMinutes}|'
+        '${config.overlayPermissionIntervalMinutes}|'
         '${config.onboardingAdsOverrideActive}|'
         '${config.onboardingAdsControlSignature}|'
         '${config.onboardingShowAdOnOpen}';
@@ -95,7 +95,8 @@ class AppAnalytics {
         'max_ads_per_trigger': config.maxAdsPerTrigger,
         'ads_source': config.adsConfigSource,
         'overlay_permission_enabled': config.overlayPermissionEnabled,
-        'overlay_delay_minutes': config.overlayPermissionDelayMinutes,
+        'overlay_prompt_interval_minutes':
+            config.overlayPermissionIntervalMinutes,
         'onboarding_ads_source': config.onboardingAdsConfigSource,
         'onboarding_ads_controls': config.onboardingAdsControlSignature,
         'onboarding_show_on_open': config.onboardingShowAdOnOpen,
