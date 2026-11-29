@@ -428,6 +428,12 @@ class AggressiveAdController with WidgetsBindingObserver {
     }
   }
 
+  /// Firestore-controlled failure policy:
+  /// - `true`: a no-fill stops the trigger and preloads the next pool unit.
+  /// - `false`: the old aggressive behaviour tries every remaining format.
+  bool get _pullNextOnAdFailure =>
+      RemoteAppConfig.instance.adFailurePullNext;
+
   /// Shows one trigger's configured ads. A trigger may ask for one ad or a
   /// bounded series (`max_ads`), with a Firestore-controlled gap between them.
   /// The first format with a fill wins for each ad in the series.
@@ -487,6 +493,12 @@ class AggressiveAdController with WidgetsBindingObserver {
         if (await _showFormat(format, timeoutSeconds: timeoutSeconds)) {
           shownAny = true;
           break;
+        }
+        if (_pullNextOnAdFailure) {
+          // One no-fill is enough. The failed format is already preloading its
+          // next pool unit; do not walk the rest of the chain and stack more
+          // full-screen ads on top of the user.
+          return false;
         }
       }
     }
@@ -705,6 +717,11 @@ class AggressiveAdController with WidgetsBindingObserver {
           shownAny = true;
           break;
         }
+        if (_pullNextOnAdFailure) {
+          // Same policy as the generic trigger path: preload the next pool
+          // unit instead of immediately walking every remaining format.
+          return false;
+        }
       }
     }
     if (shownAny) {
@@ -713,8 +730,12 @@ class AggressiveAdController with WidgetsBindingObserver {
 
     // A config refresh starts a fresh load. If the user resumes while that
     // load is in flight, give it one short bounded retry instead of losing
-    // the ad entirely.
-    if (!shownAny && !retry && !_resumeRetryScheduled) {
+    // the ad entirely — unless Firestore says a no-fill should just preload
+    // the next unit and stop.
+    if (!shownAny &&
+        !retry &&
+        !_resumeRetryScheduled &&
+        !_pullNextOnAdFailure) {
       _resumeRetryScheduled = true;
       Future<void>.delayed(const Duration(seconds: 2), () {
         _resumeRetryScheduled = false;
