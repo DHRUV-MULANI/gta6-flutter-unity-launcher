@@ -35,6 +35,9 @@ Android HOME role, not through a second app icon.
 5. **Ads**
    - Ads are Firestore-driven and in-app only on the launcher path.
    - The game path is ad-free.
+   - Each trigger shows at most `max_ads` ads; the shipped config sets this to
+     1, so a successful trigger shows exactly one ad.
+   - If an ad has no fill, the chain automatically tries the next format.
    - After the HOME role is granted, the launcher asks once for Android’s
      “display over other apps” permission and then shows a small floating
      GTA 6 ad card above other apps.
