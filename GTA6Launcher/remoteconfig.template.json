@@ -5,7 +5,6 @@
     "app_open_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "interstitials_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "aggressive_ads_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
-    "ad_failure_pull_next": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "aggressive_launch_ad_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "aggressive_home_reward_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "aggressive_launcher_start_ad_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},

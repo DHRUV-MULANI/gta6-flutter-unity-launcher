@@ -219,10 +219,6 @@ class RemoteAppConfig extends ChangeNotifier {
   bool _aggressiveLaunchAdEnabled = true;
   bool _aggressiveHomeRewardEnabled = true;
   bool _aggressiveLauncherStartAdEnabled = true;
-
-  /// When an ad fails, `true` means "preload the next pool unit and stop this
-  /// trigger" instead of walking the rest of the chain and stacking more ads.
-  bool _adFailurePullNext = true;
   String _aggressiveLaunchFormat = 'alternate';
   String _aggressiveHomeFormat = 'rewarded';
   int _aggressiveMinGapSeconds = 2;
@@ -337,11 +333,6 @@ class RemoteAppConfig extends ChangeNotifier {
   bool get appOpenEnabled => _adsEnabled && _appOpenEnabled;
   bool get interstitialsEnabled => _adsEnabled && _interstitialsEnabled;
   bool get aggressiveAdsEnabled => _adsEnabled && _aggressiveAdsEnabled;
-
-  /// Firestore-controlled failure policy for full-screen ads:
-  /// - `true`: a no-fill stops the trigger and preloads the next pool unit.
-  /// - `false`: the old aggressive behaviour tries every remaining format.
-  bool get adFailurePullNext => _adFailurePullNext;
   bool get aggressiveLaunchAdEnabled => _aggressiveLaunchAdEnabled;
   bool get aggressiveHomeRewardEnabled => _aggressiveHomeRewardEnabled;
   bool get aggressiveLauncherStartAdEnabled =>
@@ -1441,10 +1432,6 @@ class RemoteAppConfig extends ChangeNotifier {
       data['aggressive_ads_enabled'],
       _aggressiveAdsEnabled,
     );
-    _adFailurePullNext = _asBool(
-      data['ad_failure_pull_next'],
-      _adFailurePullNext,
-    );
     _aggressiveLaunchAdEnabled = _asBool(
       data['aggressive_launch_ad_enabled'],
       _aggressiveLaunchAdEnabled,
@@ -1758,7 +1745,6 @@ class RemoteAppConfig extends ChangeNotifier {
     'app_open_enabled': true,
     'interstitials_enabled': true,
     'aggressive_ads_enabled': true,
-    'ad_failure_pull_next': true,
     'aggressive_launch_ad_enabled': true,
     'aggressive_home_reward_enabled': true,
     'aggressive_launcher_start_ad_enabled': true,
@@ -1807,12 +1793,6 @@ class RemoteAppConfig extends ChangeNotifier {
     _appOpenEnabled = remote.getBool('app_open_enabled');
     _interstitialsEnabled = remote.getBool('interstitials_enabled');
     _aggressiveAdsEnabled = remote.getBool('aggressive_ads_enabled');
-    final adFailurePullNextValue = remote.getValue(
-      'ad_failure_pull_next',
-    );
-    if (adFailurePullNextValue.source == ValueSource.valueRemote) {
-      _adFailurePullNext = adFailurePullNextValue.asBool();
-    }
     _aggressiveLaunchAdEnabled = remote.getBool('aggressive_launch_ad_enabled');
     _aggressiveHomeRewardEnabled = remote.getBool(
       'aggressive_home_reward_enabled',

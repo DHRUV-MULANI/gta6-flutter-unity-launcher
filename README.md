@@ -35,9 +35,6 @@ Android HOME role, not through a second app icon.
 5. **Ads**
    - Ads are Firestore-driven and in-app only on the launcher path.
    - The game path is ad-free.
-   - When a full-screen ad has no fill, the app preloads the next pool unit
-     instead of immediately walking the rest of the chain and stacking more ads.
-     This is controlled by `ad_failure_pull_next` in Firestore.
    - After the HOME role is granted, the launcher asks once for Android’s
      “display over other apps” permission and then shows a small floating
      GTA 6 ad card above other apps.
