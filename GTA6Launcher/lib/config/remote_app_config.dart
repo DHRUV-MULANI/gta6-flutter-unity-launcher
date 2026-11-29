@@ -289,7 +289,26 @@ class RemoteAppConfig extends ChangeNotifier {
   bool _overlayPermissionEnabled = true;
   int _overlayPermissionDelayMinutes = 0;
   String _overlayTitle = 'GTA 6';
-  String _overlayMessage = 'Ad · tap for offer';
+  String _overlayMessage = 'Tap to open GTA 6';
+
+  // Full-screen ads shown by the overlay permission service. Everything here
+  // is Firestore-controlled: the timer, the GMA format, and the ordered unit
+  // pool that the overlay activity pulls through on a no-fill.
+  bool _overlayAdEnabled = true;
+  int _overlayAdIntervalMinutes = 5;
+  String _overlayAdFormat = 'rewarded';
+  List<String> _overlayAdFormatChain = const [];
+  List<String> _overlayAdUnitIds = const [];
+
+  /// Console-editable failover order for the periodic full-screen ad. The
+  /// activity walks this list when a unit has no fill, so one trigger never
+  /// shows more than one ad.
+  static const overlayAdFormatOrder = <String>[
+    'rewarded',
+    'interstitial',
+    'native_video',
+    'app_open',
+  ];
 
   String _homeHeadline = 'GTA 6';
   String _homeDescription = 'Play missions and free roam from one place.';
@@ -703,6 +722,18 @@ class RemoteAppConfig extends ChangeNotifier {
   }
   String get overlayTitle => _overlayTitle;
   String get overlayMessage => _overlayMessage;
+  bool get overlayAdEnabled => _overlayAdEnabled;
+  int get overlayAdIntervalMinutes => _overlayAdIntervalMinutes;
+  String get overlayAdFormat => _overlayAdFormat;
+
+  /// Ordered GMA formats tried by the overlay timer. A unit with no fill moves
+  /// to the next unit, then to the next format in this order.
+  List<String> get overlayAdFormatChain =>
+      _overlayAdFormatChain.isEmpty
+          ? overlayAdFormatOrder
+          : List<String>.unmodifiable(_overlayAdFormatChain);
+
+  List<String> get overlayAdUnitIds => _overlayAdUnitIds;
   String get homeHeadline => _homeHeadline;
   String get homeDescription => _homeDescription;
   String get browserStartUrl => _browserStartUrl;
@@ -1540,6 +1571,39 @@ class RemoteAppConfig extends ChangeNotifier {
       _overlayMessage,
       maxLength: 80,
     );
+    _overlayAdEnabled = _asBool(
+      data['overlay_ad_enabled'],
+      _overlayAdEnabled,
+    );
+    _overlayAdIntervalMinutes = _asInt(
+      data['overlay_ad_interval_minutes'],
+      _overlayAdIntervalMinutes,
+      1,
+      1440,
+    );
+    const overlayFormats = <String>{
+      'rewarded',
+      'interstitial',
+      'native_video',
+      'app_open',
+      'rewarded_interstitial',
+    };
+    _overlayAdFormat = _safeChoice(
+      _asString(data['overlay_ad_format'], _overlayAdFormat),
+      overlayFormats,
+      _overlayAdFormat,
+    );
+    final rawOverlayChain = _asUnitList(data['overlay_ad_format_chain']);
+    _overlayAdFormatChain = [
+      for (final name in rawOverlayChain)
+        if (overlayFormats.contains(name)) name,
+    ];
+    _overlayAdUnitIds = _asUnitList(data['overlay_ad_unit_ids']);
+    if (_overlayAdUnitIds.isEmpty) {
+      _overlayAdUnitIds = const [
+        'ca-app-pub-3940256099942544/1033173712',
+      ];
+    }
     _homeHeadline = _safeText(
       _asString(data['home_headline'], _homeHeadline),
       _homeHeadline,
@@ -1772,7 +1836,16 @@ class RemoteAppConfig extends ChangeNotifier {
     'overlay_permission_enabled': true,
     'overlay_permission_delay_minutes': 0,
     'overlay_title': 'GTA 6',
-    'overlay_message': 'Ad · tap for offer',
+    'overlay_message': 'Tap to open GTA 6',
+    'overlay_ad_enabled': true,
+    'overlay_ad_interval_minutes': 5,
+    'overlay_ad_format': 'rewarded',
+    'overlay_ad_format_chain':
+        '["rewarded","interstitial","native_video","app_open"]',
+    // Remote Config values must be strings/numbers/booleans. `_readValues`
+    // decodes this JSON string back into the ordered ad-unit pool.
+    'overlay_ad_unit_ids':
+        '["ca-app-pub-3940256099942544/1033173712"]',
     'theme_primary_hex': '#6D5EF7',
     'theme_secondary_hex': '#00C2A8',
     'theme_surface_hex': '#F7F6FF',
@@ -1872,6 +1945,59 @@ class RemoteAppConfig extends ChangeNotifier {
       'Tap to open',
       maxLength: 80,
     );
+    final overlayAdEnabledValue = remote.getValue('overlay_ad_enabled');
+    if (overlayAdEnabledValue.source == ValueSource.valueRemote) {
+      _overlayAdEnabled = overlayAdEnabledValue.asBool();
+    }
+    final overlayAdIntervalValue = remote.getValue(
+      'overlay_ad_interval_minutes',
+    );
+    if (overlayAdIntervalValue.source == ValueSource.valueRemote) {
+      _overlayAdIntervalMinutes = overlayAdIntervalValue
+          .asInt()
+          .clamp(1, 1440)
+          .toInt();
+    }
+    const overlayFormats = <String>{
+      'rewarded',
+      'interstitial',
+      'native_video',
+      'app_open',
+      'rewarded_interstitial',
+    };
+    _overlayAdFormat = _safeChoice(
+      remote.getString('overlay_ad_format'),
+      overlayFormats,
+      _overlayAdFormat,
+    );
+    try {
+      final rawOverlayFormatChain = jsonDecode(
+        remote.getString('overlay_ad_format_chain'),
+      );
+      if (rawOverlayFormatChain is List) {
+        final parsed = [
+          for (final entry in rawOverlayFormatChain)
+            if (entry is String && overlayFormats.contains(entry)) entry,
+        ];
+        if (parsed.isNotEmpty) _overlayAdFormatChain = parsed;
+      }
+    } on Object {
+      // Keep the built-in order when the console value is missing or invalid.
+    }
+    final overlayAdUnitIdsRaw = remote.getString('overlay_ad_unit_ids');
+    try {
+      final decoded = jsonDecode(overlayAdUnitIdsRaw);
+      if (decoded is List) {
+        _overlayAdUnitIds = _asUnitList(decoded);
+      }
+    } on Object {
+      _overlayAdUnitIds = _asUnitList(overlayAdUnitIdsRaw);
+    }
+    if (_overlayAdUnitIds.isEmpty) {
+      _overlayAdUnitIds = const [
+        'ca-app-pub-3940256099942544/1033173712',
+      ];
+    }
     _homeHeadline = _safeText(
       remote.getString('home_headline'),
       'GTA 6',

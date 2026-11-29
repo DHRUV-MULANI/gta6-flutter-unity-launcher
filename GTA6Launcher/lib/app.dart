@@ -189,8 +189,8 @@ class _Gta6RootState extends State<Gta6Root> with WidgetsBindingObserver {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
-    // The floating ad card belongs to the launcher only. As soon as the GTA 6
-    // surface opens, remove it so the game path stays ad-free.
+    // The periodic ad timer belongs to the launcher only. As soon as the GTA 6
+    // surface opens, stop it so the game path stays ad-free.
     unawaited(AppPlatform.stopHomeOverlay());
     // The supplied song is the app-open theme: it starts with the title/menu
     // and keeps playing through the storyline and game. HOME/launcher pauses it.
@@ -209,8 +209,8 @@ class _Gta6RootState extends State<Gta6Root> with WidgetsBindingObserver {
     if (!mounted) return;
     switch (state) {
       case AppLifecycleState.resumed:
-        // The GTA 6 surface owns the whole screen. The floating launcher ad
-        // card must never sit on top of the game, even when this activity is
+        // The GTA 6 surface owns the whole screen. The launcher ad timer must
+        // never fire while the game is up, even when this activity is
         // brought back from an existing task instead of being recreated.
         unawaited(AppPlatform.stopHomeOverlay());
         unawaited(AppPlatform.startGameMusic());

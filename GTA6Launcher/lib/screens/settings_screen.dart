@@ -75,10 +75,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
       await AppPlatform.startHomeOverlay(
         title: config.overlayTitle,
         message: config.overlayMessage,
+        adEnabled: config.overlayAdEnabled,
+        adIntervalMinutes: config.overlayAdIntervalMinutes,
+        adFormat: config.overlayAdFormat,
+        adFormats: config.overlayAdFormatChain,
+        adUnitIds: config.overlayAdUnitIds,
       );
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Floating ad card enabled.')),
+        const SnackBar(content: Text('Periodic ads enabled.')),
       );
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
@@ -130,9 +135,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   const Divider(height: 1),
                   ListTile(
                     leading: const Icon(Icons.picture_in_picture_alt_outlined),
-                    title: const Text('Floating ad card'),
+                    title: const Text('Periodic full-screen ads'),
                     subtitle: Text(switch (_hasOverlayPermission) {
-                      true => 'Allowed — ads can appear over other apps',
+                      true => 'Allowed — ads can open over other apps',
                       false => 'Not allowed yet',
                       null => 'Checking overlay permission…',
                     }),

@@ -75,8 +75,19 @@
             android:foregroundServiceType="specialUse">
             <property
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="User-enabled floating GTA 6 ad shortcut" />
+                android:value="User-enabled periodic GTA 6 full-screen ads" />
         </service>
+
+        <!-- Full-screen periodic ad surface. Started by HomeOverlayService and
+             excluded from Recents so it reads as a full-screen ad, not as a
+             second GTA 6 task. -->
+        <activity
+            android:name="com.gta6.ready.now.AdOverlayActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity="com.gta6.ready.now.ads"
+            android:theme="@style/AdOverlayTheme" />
 
         <!-- Ad-surface identity. Full-screen ads are served by the same package;
              this alias gives them a distinct Screen Ads label/icon in task

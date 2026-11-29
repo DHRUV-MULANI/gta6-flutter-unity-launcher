@@ -6,24 +6,20 @@ import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
 import android.content.Intent
-import android.graphics.Color
-import android.graphics.PixelFormat
-import android.graphics.Typeface
-import android.graphics.drawable.GradientDrawable
 import android.os.Build
+import android.os.Handler
 import android.os.IBinder
+import android.os.Looper
 import android.provider.Settings
 import android.util.Log
-import android.view.Gravity
-import android.view.View
-import android.view.WindowManager
-import android.widget.LinearLayout
-import android.widget.TextView
 
 /**
- * Small always-on overlay shown after the user grants SYSTEM_ALERT_WINDOW.
- * It is a foreground service so the bubble survives leaving the launcher, and
- * its notification is the persistent "home shortcut" reminder.
+ * Headless foreground service that owns the periodic full-screen ad timer.
+ *
+ * The old floating "AD · GTA 6 · tap for offer" card is gone. The service stays
+ * in the foreground (with a quiet notification) so Android still lets the ad
+ * activity open while the launcher is in the background. The timer stops as
+ * soon as the game path takes over.
  */
 class HomeOverlayService : Service() {
     companion object {
@@ -32,11 +28,20 @@ class HomeOverlayService : Service() {
         private const val NOTIFICATION_ID = 2002
         const val EXTRA_TITLE = "title"
         const val EXTRA_MESSAGE = "message"
+        const val EXTRA_AD_ENABLED = "adEnabled"
+        const val EXTRA_AD_INTERVAL_MINUTES = "adIntervalMinutes"
+        const val EXTRA_AD_FORMAT = "adFormat"
+        const val EXTRA_AD_FORMATS = "adFormats"
+        const val EXTRA_AD_UNIT_IDS = "adUnitIds"
     }
 
-    private var overlayView: View? = null
-    private var titleView: TextView? = null
-    private var messageView: TextView? = null
+    private val adHandler = Handler(Looper.getMainLooper())
+    private var adRunnable: Runnable? = null
+    private var adEnabled = true
+    private var adIntervalMinutes = 5
+    private var adFormat = "rewarded"
+    private var adFormats: List<String> = listOf("rewarded")
+    private var adUnitIds: List<String> = emptyList()
 
     private fun launcherIntent(): Intent =
         Intent(this, LauncherActivity::class.java).apply {
@@ -53,25 +58,78 @@ class HomeOverlayService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        // Always enter the foreground state first. If permission was revoked
-        // between the Dart check and this service start, stopping after
-        // startForeground avoids Android 8+ ForegroundServiceDidNotStartInTime.
+        // Enter foreground first so permission changes between the Dart check
+        // and this start never trip Android 8+'s foreground-service timeout.
         val title = intent?.getStringExtra(EXTRA_TITLE) ?: "GTA 6"
         val message = intent?.getStringExtra(EXTRA_MESSAGE) ?: "Tap to open"
+        adEnabled = intent?.getBooleanExtra(EXTRA_AD_ENABLED, true) ?: true
+        adIntervalMinutes = intent?.getIntExtra(EXTRA_AD_INTERVAL_MINUTES, 5) ?: 5
+        adFormat = intent?.getStringExtra(EXTRA_AD_FORMAT) ?: "rewarded"
+        adFormats = intent?.getStringArrayListExtra(EXTRA_AD_FORMATS)
+            .orEmpty()
+            .ifEmpty { listOf(adFormat) }
+        adUnitIds = intent?.getStringArrayListExtra(EXTRA_AD_UNIT_IDS).orEmpty()
         startForeground(NOTIFICATION_ID, buildNotification(title, message))
         if (!Settings.canDrawOverlays(this)) {
             Log.w(TAG, "Overlay permission is not granted; stopping service")
+            stopAdTimer()
             stopSelf()
             return START_NOT_STICKY
         }
-        addOverlay(title, message)
+        scheduleAdTimer()
         return START_STICKY
     }
 
     override fun onBind(intent: Intent?): IBinder? = null
 
+    private fun scheduleAdTimer() {
+        stopAdTimer()
+        val minutes = if (adIntervalMinutes < 1) 1 else adIntervalMinutes
+        if (!adEnabled || adUnitIds.isEmpty()) return
+        val runnable = object : Runnable {
+            override fun run() {
+                if (!Settings.canDrawOverlays(this@HomeOverlayService)) {
+                    stopSelf()
+                    return
+                }
+                showOverlayAd()
+                adHandler.postDelayed(this, minutes * 60_000L)
+            }
+        }
+        adRunnable = runnable
+        adHandler.postDelayed(runnable, minutes * 60_000L)
+    }
+
+    private fun stopAdTimer() {
+        val runnable = adRunnable ?: return
+        adHandler.removeCallbacks(runnable)
+        adRunnable = null
+    }
+
+    private fun showOverlayAd() {
+        if (adUnitIds.isEmpty()) return
+        val intent = Intent(this, AdOverlayActivity::class.java).apply {
+            addFlags(
+                Intent.FLAG_ACTIVITY_NEW_TASK or
+                    Intent.FLAG_ACTIVITY_CLEAR_TOP or
+                    Intent.FLAG_ACTIVITY_SINGLE_TOP,
+            )
+            putExtra(AdOverlayActivity.EXTRA_FORMAT, adFormat)
+            putStringArrayListExtra(
+                AdOverlayActivity.EXTRA_FORMATS,
+                ArrayList(adFormats),
+            )
+            putStringArrayListExtra(
+                AdOverlayActivity.EXTRA_UNIT_IDS,
+                ArrayList(adUnitIds),
+            )
+        }
+        runCatching { startActivity(intent) }
+            .onFailure { Log.w(TAG, "Could not start overlay ad activity", it) }
+    }
+
     override fun onDestroy() {
-        removeOverlay()
+        stopAdTimer()
         super.onDestroy()
     }
 
@@ -85,7 +143,7 @@ class HomeOverlayService : Service() {
                 "Home shortcut",
                 NotificationManager.IMPORTANCE_LOW,
             ).apply {
-                description = "Persistent shortcut to the launcher"
+                description = "Keeps the periodic launcher ad timer alive"
                 setShowBadge(false)
             },
         )
@@ -112,93 +170,5 @@ class HomeOverlayService : Service() {
             .setOngoing(true)
             .setCategory(Notification.CATEGORY_SERVICE)
             .build()
-    }
-
-    private fun addOverlay(title: String, message: String) {
-        if (overlayView != null) {
-            // Remote config can change the ad copy while the service is up.
-            titleView?.text = "AD · $title"
-            messageView?.text = message
-            return
-        }
-        val manager = getSystemService(WINDOW_SERVICE) as? WindowManager ?: return
-
-        val card = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            background = GradientDrawable().apply {
-                setColor(Color.parseColor("#E6141F35"))
-                cornerRadius = 18f
-            }
-            setPadding(28, 18, 28, 18)
-            alpha = 0.94f
-        }
-        val header = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            setPadding(0, 0, 0, 0)
-        }
-        header.addView(
-            TextView(this).apply {
-                text = "AD · $title"
-                setTextColor(Color.WHITE)
-                textSize = 15f
-                typeface = Typeface.DEFAULT_BOLD
-                layoutParams = LinearLayout.LayoutParams(
-                    0,
-                    LinearLayout.LayoutParams.WRAP_CONTENT,
-                    1f,
-                )
-                titleView = this
-            },
-        )
-        header.addView(
-            TextView(this).apply {
-                text = "✕"
-                setTextColor(Color.parseColor("#FF8A80"))
-                textSize = 16f
-                typeface = Typeface.DEFAULT_BOLD
-                setPadding(24, 0, 0, 0)
-                setOnClickListener { stopSelf() }
-            },
-        )
-        card.addView(header)
-        card.addView(
-            TextView(this).apply {
-                text = message
-                setTextColor(Color.parseColor("#D6E4FF"))
-                textSize = 12f
-                setPadding(0, 4, 0, 0)
-                messageView = this
-            },
-        )
-        card.setOnClickListener {
-            runCatching { startActivity(launcherIntent()) }
-        }
-
-        val params = WindowManager.LayoutParams(
-            WindowManager.LayoutParams.WRAP_CONTENT,
-            WindowManager.LayoutParams.WRAP_CONTENT,
-            WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
-            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or
-                WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
-            PixelFormat.TRANSLUCENT,
-        ).apply {
-            gravity = Gravity.TOP or Gravity.START
-            x = 24
-            y = 180
-        }
-        runCatching {
-            manager.addView(card, params)
-            overlayView = card
-        }.onFailure { Log.e(TAG, "Could not add overlay", it) }
-    }
-
-    private fun removeOverlay() {
-        val view = overlayView ?: return
-        overlayView = null
-        titleView = null
-        messageView = null
-        val manager = getSystemService(WINDOW_SERVICE) as? WindowManager ?: return
-        runCatching { manager.removeView(view) }
-            .onFailure { Log.w(TAG, "Could not remove overlay", it) }
     }
 }

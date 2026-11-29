@@ -40,7 +40,7 @@ class _Gta6GameScreenState extends State<Gta6GameScreen> {
   @override
   void initState() {
     super.initState();
-    // The game surface is ad-free. Remove the launcher's floating ad card even
+    // The game surface is ad-free. Stop the launcher's ad timer even
     // when this screen is reached by bringing an existing task back to front.
     unawaited(AppPlatform.stopHomeOverlay());
     _readyTimeout = Timer(const Duration(seconds: 12), () {

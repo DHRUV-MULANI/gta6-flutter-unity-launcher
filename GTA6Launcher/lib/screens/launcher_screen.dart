@@ -110,7 +110,7 @@ class _LauncherScreenState extends State<LauncherScreen>
   void _onConfigChanged() {
     if (!mounted || RemoteAppConfig.instance.isFetching) return;
     setState(() {});
-    // Firestore can enable the floating ad card after the launcher is already
+    // Firestore can enable the periodic ad timer after the launcher is already
     // visible; re-run the prompt/start check when config settles.
     unawaited(OverlayPermissionController.sync());
   }

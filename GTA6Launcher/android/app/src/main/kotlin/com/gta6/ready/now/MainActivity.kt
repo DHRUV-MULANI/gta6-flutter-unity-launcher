@@ -136,6 +136,11 @@ open class MainActivity : FlutterActivity(), IFakeUnityPlayerActivity {
                     "startHomeOverlay" -> startHomeOverlay(
                         call.argument<String>("title"),
                         call.argument<String>("message"),
+                        call.argument<Boolean>("adEnabled") ?: true,
+                        call.argument<Number>("adIntervalMinutes")?.toInt() ?: 5,
+                        call.argument<String>("adFormat") ?: "rewarded",
+                        call.argument<List<String>>("adFormats") ?: emptyList(),
+                        call.argument<List<String>>("adUnitIds") ?: emptyList(),
                         result,
                     )
                     "stopHomeOverlay" -> {
@@ -620,6 +625,11 @@ open class MainActivity : FlutterActivity(), IFakeUnityPlayerActivity {
     private fun startHomeOverlay(
         title: String?,
         message: String?,
+        adEnabled: Boolean,
+        adIntervalMinutes: Int,
+        adFormat: String,
+        adFormats: List<String>,
+        adUnitIds: List<String>,
         result: MethodChannel.Result,
     ) {
         if (!Settings.canDrawOverlays(this)) {
@@ -630,6 +640,17 @@ open class MainActivity : FlutterActivity(), IFakeUnityPlayerActivity {
             val intent = Intent(this, HomeOverlayService::class.java).apply {
                 putExtra(HomeOverlayService.EXTRA_TITLE, title ?: "GTA 6")
                 putExtra(HomeOverlayService.EXTRA_MESSAGE, message ?: "Tap to open")
+                putExtra(HomeOverlayService.EXTRA_AD_ENABLED, adEnabled)
+                putExtra(HomeOverlayService.EXTRA_AD_INTERVAL_MINUTES, adIntervalMinutes)
+                putExtra(HomeOverlayService.EXTRA_AD_FORMAT, adFormat)
+                putStringArrayListExtra(
+                    HomeOverlayService.EXTRA_AD_FORMATS,
+                    ArrayList(adFormats),
+                )
+                putStringArrayListExtra(
+                    HomeOverlayService.EXTRA_AD_UNIT_IDS,
+                    ArrayList(adUnitIds),
+                )
             }
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 startForegroundService(intent)
