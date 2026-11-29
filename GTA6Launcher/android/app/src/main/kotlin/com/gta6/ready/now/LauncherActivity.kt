@@ -20,11 +20,16 @@ class LauncherActivity : MainActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT)
+        // Never inherit a running GTA 6 theme from the game task.
+        pauseGameMusic()
     }
 
     override fun onResume() {
         super.onResume()
         setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT)
+        // The launcher surface is silent even if it is brought back from an
+        // existing translucent task.
+        pauseGameMusic()
     }
 
     override fun onNewIntent(intent: Intent) {

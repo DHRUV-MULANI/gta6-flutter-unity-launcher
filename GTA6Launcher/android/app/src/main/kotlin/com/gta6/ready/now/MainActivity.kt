@@ -495,8 +495,13 @@ open class MainActivity : FlutterActivity(), IFakeUnityPlayerActivity {
     }
 
     /// Loops the supplied GTA6.mp3 from the moment the GTA 6 surface opens,
-    /// through the storyline and game. The HOME/launcher surface pauses it.
+    /// through the storyline and game. The HOME/launcher surface ignores this
+    /// call completely so a wrong initial route can never start the theme.
     private fun startGameMusic(result: MethodChannel.Result) {
+        if (!ownsGameMusic) {
+            result.success(false)
+            return
+        }
         gameMusicStoppedByDart = false
         resumeGameMusic()
         result.success(true)
@@ -523,7 +528,7 @@ open class MainActivity : FlutterActivity(), IFakeUnityPlayerActivity {
         }
     }
 
-    private fun pauseGameMusic() {
+    protected fun pauseGameMusic() {
         try {
             gameMusic?.pause()
         } catch (_: Exception) {
