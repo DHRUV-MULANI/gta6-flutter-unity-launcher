@@ -42,37 +42,40 @@
   ],
   "ad_units": {
     "app_open": [
-      "ca-app-pub-3940256099942544/9257395921"
+      "/21775744923/example/app-open"
     ],
     "banner": [
-      "ca-app-pub-3940256099942544/6300978111"
+      "/21775744923/example/fixed-size-banner"
     ],
     "banner_adaptive": [
-      "ca-app-pub-3940256099942544/9214589741"
+      "/21775744923/example/adaptive-banner"
     ],
     "banner_inline": [
-      "ca-app-pub-3940256099942544/9214589741"
+      "/21775744923/example/adaptive-banner"
     ],
     "banner_fixed": [
-      "ca-app-pub-3940256099942544/6300978111"
+      "/21775744923/example/fixed-size-banner"
     ],
     "interstitial": [
-      "ca-app-pub-3940256099942544/1033173712"
+      "/21775744923/example/interstitial"
     ],
     "rewarded": [
-      "ca-app-pub-3940256099942544/5224354917"
+      "/21775744923/example/rewarded"
     ],
     "rewarded_interstitial": [
-      "ca-app-pub-3940256099942544/5354046379"
+      "/21775744923/example/rewarded-interstitial"
     ],
     "native": [
-      "ca-app-pub-3940256099942544/2247696110"
+      "/21775744923/example/native"
     ],
     "native_video": [
-      "ca-app-pub-3940256099942544/1044960115"
+      "/21775744923/example/native-video"
     ],
     "picture_in_picture": [
-      "ca-app-pub-3940256099942544/9657123429"
+      "/21775744923/example/picture-in-picture"
+    ],
+    "squeezeback": [
+      "/21775744923/example/squeezeback"
     ]
   },
   "placements": {

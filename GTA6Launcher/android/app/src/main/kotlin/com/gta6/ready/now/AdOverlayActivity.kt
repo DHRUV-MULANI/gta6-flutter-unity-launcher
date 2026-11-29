@@ -30,33 +30,25 @@ import com.google.android.libraries.ads.mobile.sdk.rewarded.RewardedAd
 import com.google.android.libraries.ads.mobile.sdk.rewarded.RewardedAdEventCallback
 import com.google.android.libraries.ads.mobile.sdk.rewardedinterstitial.RewardedInterstitialAd
 import com.google.android.libraries.ads.mobile.sdk.rewardedinterstitial.RewardedInterstitialAdEventCallback
+import org.json.JSONArray
 
 /**
  * Full-screen periodic ad surface used by [HomeOverlayService].
  *
- * Firestore controls the ordered format chain and the ordered ad-unit pool.
- * A no-fill on one unit pulls the next unit; after the pool is exhausted the
- * activity moves to the next format. The first ad that loads is the only ad the
- * user sees for that timer tick, then the activity finishes.
+ * Firestore controls the ordered format chain. The unit pools come from the
+ * shared `ad_units` configuration through AdUnits.plan(). A no-fill on one unit
+ * pulls the next unit; after the pool is exhausted the activity moves to the
+ * next format. The first ad that loads is the only ad the user sees for that
+ * timer tick, then the activity finishes.
  */
 class AdOverlayActivity : Activity() {
     companion object {
         const val EXTRA_FORMAT = "format"
-        const val EXTRA_FORMATS = "formats"
-        const val EXTRA_UNIT_IDS = "unitIds"
+        const val EXTRA_AD_ATTEMPTS = "adAttempts"
         private const val TAG = "ADFARM_OVERLAY"
-
-        // Google's public test IDs are only used after the Firestore pool for a
-        // format has been exhausted, so every format in the chain can be tried.
-        private val testUnits = mapOf(
-            "rewarded" to "ca-app-pub-3940256099942544/5224354917",
-            "interstitial" to "ca-app-pub-3940256099942544/1033173712",
-            "native_video" to "ca-app-pub-3940256099942544/1044960115",
-            "app_open" to "ca-app-pub-3940256099942544/9257395921",
-            "rewarded_interstitial" to "ca-app-pub-3940256099942544/5354046379",
-        )
     }
 
+    private data class FormatAttempt(val format: String, val unitIds: List<String>)
     private data class Attempt(val format: String, val unitId: String)
 
     private var attempts: List<Attempt> = emptyList()
@@ -79,16 +71,34 @@ class AdOverlayActivity : Activity() {
             View(this).apply { setBackgroundColor(Color.BLACK) },
         )
         val primary = intent.getStringExtra(EXTRA_FORMAT) ?: "rewarded"
-        val formats = intent.getStringArrayListExtra(EXTRA_FORMATS)
-            .orEmpty()
-            .ifEmpty { listOf(primary) }
-        val units = intent.getStringArrayListExtra(EXTRA_UNIT_IDS).orEmpty()
-        attempts = formats.flatMap { format ->
-            (units + listOfNotNull(testUnits[format]))
-                .distinct()
-                .map { Attempt(format, it) }
-        }
+        attempts = parseAttempts(
+            intent.getStringExtra(EXTRA_AD_ATTEMPTS) ?: "[]",
+            primary,
+        )
         loadNext()
+    }
+
+    private fun parseAttempts(json: String, primaryFormat: String): List<Attempt> {
+        val parsed = mutableListOf<FormatAttempt>()
+        runCatching {
+            val array = JSONArray(json)
+            for (index in 0 until array.length()) {
+                val item = array.getJSONObject(index)
+                val format = item.optString("format").ifBlank { primaryFormat }
+                val units = item.optJSONArray("units") ?: continue
+                val unitIds = (0 until units.length()).mapNotNull { unitIndex ->
+                    units.optString(unitIndex).takeIf { it.isNotBlank() }
+                }
+                if (unitIds.isNotEmpty()) {
+                    parsed += FormatAttempt(format, unitIds.distinct())
+                }
+            }
+        }.onFailure { error ->
+            Log.w(TAG, "Invalid overlay ad attempts", error)
+        }
+        return parsed.flatMap { attempt ->
+            attempt.unitIds.map { unitId -> Attempt(attempt.format, unitId) }
+        }
     }
 
     private fun loadNext() {
@@ -103,6 +113,7 @@ class AdOverlayActivity : Activity() {
         }
         val current = attempts[attemptIndex]
         attemptIndex++
+        Log.d(TAG, "Overlay attempt ${attemptIndex}/${attempts.size}: ${current.format} ${current.unitId}")
         when (current.format) {
             "interstitial" -> loadInterstitial(current.unitId)
             "app_open" -> loadAppOpen(current.unitId)

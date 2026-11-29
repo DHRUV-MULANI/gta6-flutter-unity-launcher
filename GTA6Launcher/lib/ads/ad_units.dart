@@ -19,19 +19,19 @@ import '../config/remote_app_config.dart';
 /// * if nothing is configured the demo/production fallback is used.
 abstract final class AdUnits {
   static const appId = 'ca-app-pub-3940256099942544~3347511713';
-  static const appOpen = 'ca-app-pub-3940256099942544/9257395921';
-  static const anchoredAdaptiveBanner =
-      'ca-app-pub-3940256099942544/9214589741';
-  static const inlineAdaptiveBanner = 'ca-app-pub-3940256099942544/9214589741';
-  static const fixedBanner = 'ca-app-pub-3940256099942544/6300978111';
-  static const interstitial = 'ca-app-pub-3940256099942544/1033173712';
-  static const rewarded = 'ca-app-pub-3940256099942544/5224354917';
-  static const rewardedInterstitial = 'ca-app-pub-3940256099942544/5354046379';
-  static const native = 'ca-app-pub-3940256099942544/2247696110';
-  static const nativeVideo = 'ca-app-pub-3940256099942544/1044960115';
+  static const appOpen = '/21775744923/example/app-open';
+  static const anchoredAdaptiveBanner = '/21775744923/example/adaptive-banner';
+  static const inlineAdaptiveBanner = '/21775744923/example/adaptive-banner';
+  static const fixedBanner = '/21775744923/example/fixed-size-banner';
+  static const interstitial = '/21775744923/example/interstitial';
+  static const rewarded = '/21775744923/example/rewarded';
+  static const rewardedInterstitial = '/21775744923/example/rewarded-interstitial';
+  static const native = '/21775744923/example/native';
+  static const nativeVideo = '/21775744923/example/native-video';
   // Retained from the supplied test matrix. The standard Flutter Google Ads
   // SDK does not implement a floating picture-in-picture ad format.
-  static const pictureInPicture = 'ca-app-pub-3940256099942544/9657123429';
+  static const pictureInPicture = '/21775744923/example/picture-in-picture';
+  static const squeezeback = '/21775744923/example/squeezeback';
 
   // The launcher kit always uses Google's demo units, including in release
   // mode. These units do not earn revenue and must never be shipped as a
@@ -73,6 +73,7 @@ abstract final class AdUnits {
     'native': native,
     'native_video': nativeVideo,
     'picture_in_picture': pictureInPicture,
+    'squeezeback': squeezeback,
   };
 
   /// `--dart-define` production unit per format key.
@@ -87,6 +88,7 @@ abstract final class AdUnits {
     'native': nativeProduction,
     'native_video': nativeVideoProduction,
     'picture_in_picture': '',
+    'squeezeback': '',
   };
 
   /// Per-process rotation seed: the chosen unit differs per install/session
@@ -220,4 +222,6 @@ abstract final class AdUnits {
       first('rewarded_interstitial', placement: placement);
   static String? pictureInPictureId({String? placement}) =>
       first('picture_in_picture', placement: placement);
+  static String? squeezebackId({String? placement}) =>
+      first('squeezeback', placement: placement);
 }

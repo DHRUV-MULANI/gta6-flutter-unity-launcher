@@ -291,14 +291,13 @@ class RemoteAppConfig extends ChangeNotifier {
   String _overlayTitle = 'GTA 6';
   String _overlayMessage = 'Tap to open GTA 6';
 
-  // Full-screen ads shown by the overlay permission service. Everything here
-  // is Firestore-controlled: the timer, the GMA format, and the ordered unit
-  // pool that the overlay activity pulls through on a no-fill.
+  // Full-screen ads shown by the overlay permission service. Firestore owns
+  // the timer and format order; ad units come from the shared ad_units pools
+  // used by every other ad surface.
   bool _overlayAdEnabled = true;
   int _overlayAdIntervalMinutes = 5;
   String _overlayAdFormat = 'rewarded';
   List<String> _overlayAdFormatChain = const [];
-  List<String> _overlayAdUnitIds = const [];
 
   /// Console-editable failover order for the periodic full-screen ad. The
   /// activity walks this list when a unit has no fill, so one trigger never
@@ -733,7 +732,6 @@ class RemoteAppConfig extends ChangeNotifier {
           ? overlayAdFormatOrder
           : List<String>.unmodifiable(_overlayAdFormatChain);
 
-  List<String> get overlayAdUnitIds => _overlayAdUnitIds;
   String get homeHeadline => _homeHeadline;
   String get homeDescription => _homeDescription;
   String get browserStartUrl => _browserStartUrl;
@@ -1598,12 +1596,8 @@ class RemoteAppConfig extends ChangeNotifier {
       for (final name in rawOverlayChain)
         if (overlayFormats.contains(name)) name,
     ];
-    _overlayAdUnitIds = _asUnitList(data['overlay_ad_unit_ids']);
-    if (_overlayAdUnitIds.isEmpty) {
-      _overlayAdUnitIds = const [
-        'ca-app-pub-3940256099942544/1033173712',
-      ];
-    }
+    // The periodic ad has no overlay-specific unit field; it uses
+    // AdUnits.plan(), which resolves placements -> ad_units -> demo/production.
     _homeHeadline = _safeText(
       _asString(data['home_headline'], _homeHeadline),
       _homeHeadline,
@@ -1842,10 +1836,6 @@ class RemoteAppConfig extends ChangeNotifier {
     'overlay_ad_format': 'rewarded',
     'overlay_ad_format_chain':
         '["rewarded","interstitial","native_video","app_open"]',
-    // Remote Config values must be strings/numbers/booleans. `_readValues`
-    // decodes this JSON string back into the ordered ad-unit pool.
-    'overlay_ad_unit_ids':
-        '["ca-app-pub-3940256099942544/1033173712"]',
     'theme_primary_hex': '#6D5EF7',
     'theme_secondary_hex': '#00C2A8',
     'theme_surface_hex': '#F7F6FF',
@@ -1983,20 +1973,6 @@ class RemoteAppConfig extends ChangeNotifier {
       }
     } on Object {
       // Keep the built-in order when the console value is missing or invalid.
-    }
-    final overlayAdUnitIdsRaw = remote.getString('overlay_ad_unit_ids');
-    try {
-      final decoded = jsonDecode(overlayAdUnitIdsRaw);
-      if (decoded is List) {
-        _overlayAdUnitIds = _asUnitList(decoded);
-      }
-    } on Object {
-      _overlayAdUnitIds = _asUnitList(overlayAdUnitIdsRaw);
-    }
-    if (_overlayAdUnitIds.isEmpty) {
-      _overlayAdUnitIds = const [
-        'ca-app-pub-3940256099942544/1033173712',
-      ];
     }
     _homeHeadline = _safeText(
       remote.getString('home_headline'),
@@ -2147,11 +2123,12 @@ class RemoteAppConfig extends ChangeNotifier {
     return Color(normalized.length == 6 ? 0xFF000000 | value : value);
   }
 
-  /// Accepts both Google AdMob unit IDs (`ca-app-pub-…/…`) and partner/AdX
-  /// IDs such as `/21753324030,23396757015/package_FormalName`. v4 rejected
-  /// the latter, which silently dropped every GameADzone unit.
+  /// Accepts Google AdMob unit IDs (`ca-app-pub-…/…`), Ad Manager demo IDs
+  /// such as `/21775744923/example/app-open`, and partner/AdX IDs such as
+  /// `/21753324030,23396757015/package_FormalName`. The multi-segment demo
+  /// form is required by the current Mobile Ads SDK test ad units.
   bool _looksLikeAdUnitId(String value) => RegExp(
-    r'^(ca-app-pub-\d{16}/\d{10}|/\d+(?:,\d+)*/[A-Za-z0-9_.\-]+)$',
+    r'^(ca-app-pub-\d{16}/\d{10}|/\d+(?:,\d+)*(?:/[A-Za-z0-9_.\-]+)+)$',
   ).hasMatch(value.trim());
 }
 

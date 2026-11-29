@@ -5,6 +5,7 @@ import '../ads/ad_consent_manager.dart';
 import '../ads/ad_policy.dart';
 import '../config/remote_app_config.dart';
 import '../platform/app_platform.dart';
+import '../platform/overlay_permission_controller.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -78,8 +79,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
         adEnabled: config.overlayAdEnabled,
         adIntervalMinutes: config.overlayAdIntervalMinutes,
         adFormat: config.overlayAdFormat,
-        adFormats: config.overlayAdFormatChain,
-        adUnitIds: config.overlayAdUnitIds,
+        adAttempts: OverlayPermissionController.adAttemptsJson(),
       );
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(

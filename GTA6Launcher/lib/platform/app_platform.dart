@@ -231,16 +231,15 @@ abstract final class AppPlatform {
   /// Starts the persistent home overlay and its notification.
   ///
   /// The overlay service also owns the Firestore-controlled periodic
-  /// full-screen ad timer. [adUnitIds] is an ordered pool: if the first unit
-  /// has no fill, the overlay activity pulls the next one.
+  /// full-screen ad timer. [adAttempts] is JSON describing each format and its
+  /// ordered unit pool, already resolved from the shared `ad_units` config.
   static Future<bool> startHomeOverlay({
     required String title,
     required String message,
     bool adEnabled = true,
     int adIntervalMinutes = 5,
     String adFormat = 'rewarded',
-    List<String> adFormats = const [],
-    List<String> adUnitIds = const [],
+    String adAttempts = '[]',
   }) async =>
       await _channel.invokeMethod<bool>('startHomeOverlay', {
         'title': title,
@@ -248,8 +247,7 @@ abstract final class AppPlatform {
         'adEnabled': adEnabled,
         'adIntervalMinutes': adIntervalMinutes,
         'adFormat': adFormat,
-        'adFormats': adFormats,
-        'adUnitIds': adUnitIds,
+        'adAttempts': adAttempts,
       }) ??
       false;
 

@@ -9,7 +9,6 @@
     "overlay_ad_interval_minutes": {"defaultValue": {"value": "5"}, "valueType": "NUMBER"},
     "overlay_ad_format": {"defaultValue": {"value": "rewarded"}, "valueType": "STRING"},
     "overlay_ad_format_chain": {"defaultValue": {"value": "[\"rewarded\",\"interstitial\",\"native_video\",\"app_open\"]"}, "valueType": "STRING"},
-    "overlay_ad_unit_ids": {"defaultValue": {"value": "[\"ca-app-pub-3940256099942544/1033173712\"]"}, "valueType": "STRING"},
     "aggressive_launch_ad_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "aggressive_home_reward_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
     "aggressive_launcher_start_ad_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},

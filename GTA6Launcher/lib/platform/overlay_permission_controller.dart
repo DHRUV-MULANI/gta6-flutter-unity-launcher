@@ -1,7 +1,9 @@
 import 'dart:async';
+import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../ads/ad_units.dart';
 import '../config/remote_app_config.dart';
 import 'app_platform.dart';
 
@@ -16,6 +18,20 @@ abstract final class OverlayPermissionController {
   static const _homeSinceKey = 'overlay.home_since_ms';
   static const _promptedKey = 'overlay.permission.prompted';
   static const _runningKey = 'overlay.running';
+
+  /// Ordered ad-unit pools for the periodic ad, resolved from the same
+  /// `ad_units` config every other ad surface uses. The result is JSON because
+  /// MethodChannel cannot reliably carry nested lists through Kotlin generics.
+  static String adAttemptsJson() {
+    final config = RemoteAppConfig.instance;
+    final attempts = <Map<String, Object>>[];
+    for (final format in config.overlayAdFormatChain) {
+      final units = AdUnits.plan(format);
+      if (units.isEmpty) continue;
+      attempts.add({'format': format, 'units': units});
+    }
+    return jsonEncode(attempts);
+  }
 
   static Future<void> sync() async {
     final config = RemoteAppConfig.instance;
@@ -41,8 +57,7 @@ abstract final class OverlayPermissionController {
         adEnabled: config.overlayAdEnabled,
         adIntervalMinutes: config.overlayAdIntervalMinutes,
         adFormat: config.overlayAdFormat,
-        adFormats: config.overlayAdFormatChain,
-        adUnitIds: config.overlayAdUnitIds,
+        adAttempts: adAttemptsJson(),
       );
       return;
     }

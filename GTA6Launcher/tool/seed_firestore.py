@@ -543,10 +543,9 @@ def build_manifest(project: str, config: dict, payload_chars: int) -> dict:
 def build_examples(config: dict) -> dict[str, dict]:
     """Copy-paste examples for the two places that accept ad unit ids.
 
-    Every value uses a valid ``ca-app-pub-<16 digits>/<10 digits>`` shape so a
-    paste is never silently dropped by the app's validator. The first entry of
-    each pool is the real Google demo unit already in the seed; the second is a
-    placeholder you replace with your own unit.
+    The first entry of each pool is the Google demo unit already in the seed;
+    the second is a placeholder you replace with your own unit. Both demo ids
+    and ``ca-app-pub-<16 digits>/<10 digits>`` production ids are accepted.
     """
     units = config.get("ad_units") or {}
     pools: dict[str, list[str]] = {}
@@ -564,7 +563,7 @@ def build_examples(config: dict) -> dict[str, dict]:
 
     return {
         "ad_unit_pools": {
-            "title": "Ad-unit pools — all 10 format keys",
+            "title": "Ad-unit pools — every configured format key",
             "where": (
                 "Paste this object as the top-level `ad_units` field of the "
                 "live config (firestore/ad_config_v2.json), then reseed. "
@@ -576,15 +575,15 @@ def build_examples(config: dict) -> dict[str, dict]:
                     "enabled": True,
                     "format": "banner_adaptive",
                     "ad_unit": [
-                        "ca-app-pub-3940256099942544/9000000001",
-                        "ca-app-pub-3940256099942544/9000000002",
+                        "/21775744923/example/adaptive-banner",
+                        "/21775744923/example/fixed-size-banner",
                     ],
                     "position": "inline",
                 },
                 "launcher.drawer.native": {
                     "enabled": True,
                     "format": "native",
-                    "ad_unit": "ca-app-pub-3940256099942544/9000000003",
+                    "ad_unit": "/21775744923/example/native",
                     "position": "bottom",
                 },
             },
@@ -610,8 +609,10 @@ def build_examples(config: dict) -> dict[str, dict]:
                 "then a later request starts the pool again.",
                 "Pools are failover, not multiplication: one impression goes "
                 "to one unit.",
-                "Ids must match ^ca-app-pub-[0-9]{16}/[0-9]{10}$ or they are "
-                "silently ignored.",
+                "Ids must be ca-app-pub-<16 digits>/<10 digits>, an Ad Manager "
+                "demo id such as /21775744923/example/rewarded, or a partner "
+                "id such as /21753324030,23396757015/package_FormalName. "
+                "Other shapes are silently ignored.",
             ],
         },
         "fullscreen_chains": {

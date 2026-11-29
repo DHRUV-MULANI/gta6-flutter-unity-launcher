@@ -12,6 +12,7 @@ import android.os.IBinder
 import android.os.Looper
 import android.provider.Settings
 import android.util.Log
+import org.json.JSONArray
 
 /**
  * Headless foreground service that owns the periodic full-screen ad timer.
@@ -31,8 +32,7 @@ class HomeOverlayService : Service() {
         const val EXTRA_AD_ENABLED = "adEnabled"
         const val EXTRA_AD_INTERVAL_MINUTES = "adIntervalMinutes"
         const val EXTRA_AD_FORMAT = "adFormat"
-        const val EXTRA_AD_FORMATS = "adFormats"
-        const val EXTRA_AD_UNIT_IDS = "adUnitIds"
+        const val EXTRA_AD_ATTEMPTS = "adAttempts"
     }
 
     private val adHandler = Handler(Looper.getMainLooper())
@@ -40,8 +40,7 @@ class HomeOverlayService : Service() {
     private var adEnabled = true
     private var adIntervalMinutes = 5
     private var adFormat = "rewarded"
-    private var adFormats: List<String> = listOf("rewarded")
-    private var adUnitIds: List<String> = emptyList()
+    private var adAttempts = "[]"
 
     private fun launcherIntent(): Intent =
         Intent(this, LauncherActivity::class.java).apply {
@@ -65,10 +64,7 @@ class HomeOverlayService : Service() {
         adEnabled = intent?.getBooleanExtra(EXTRA_AD_ENABLED, true) ?: true
         adIntervalMinutes = intent?.getIntExtra(EXTRA_AD_INTERVAL_MINUTES, 5) ?: 5
         adFormat = intent?.getStringExtra(EXTRA_AD_FORMAT) ?: "rewarded"
-        adFormats = intent?.getStringArrayListExtra(EXTRA_AD_FORMATS)
-            .orEmpty()
-            .ifEmpty { listOf(adFormat) }
-        adUnitIds = intent?.getStringArrayListExtra(EXTRA_AD_UNIT_IDS).orEmpty()
+        adAttempts = intent?.getStringExtra(EXTRA_AD_ATTEMPTS) ?: "[]"
         startForeground(NOTIFICATION_ID, buildNotification(title, message))
         if (!Settings.canDrawOverlays(this)) {
             Log.w(TAG, "Overlay permission is not granted; stopping service")
@@ -85,7 +81,12 @@ class HomeOverlayService : Service() {
     private fun scheduleAdTimer() {
         stopAdTimer()
         val minutes = if (adIntervalMinutes < 1) 1 else adIntervalMinutes
-        if (!adEnabled || adUnitIds.isEmpty()) return
+        Log.d(
+            TAG,
+            "Scheduling overlay timer enabled=$adEnabled interval=${minutes}m "
+                + "attempts=${runCatching { JSONArray(adAttempts).length() }.getOrDefault(0)}",
+        )
+        if (!adEnabled || !hasAdAttempts()) return
         val runnable = object : Runnable {
             override fun run() {
                 if (!Settings.canDrawOverlays(this@HomeOverlayService)) {
@@ -106,8 +107,12 @@ class HomeOverlayService : Service() {
         adRunnable = null
     }
 
+    private fun hasAdAttempts(): Boolean =
+        runCatching { JSONArray(adAttempts).length() > 0 }
+            .getOrDefault(false)
+
     private fun showOverlayAd() {
-        if (adUnitIds.isEmpty()) return
+        if (!hasAdAttempts()) return
         val intent = Intent(this, AdOverlayActivity::class.java).apply {
             addFlags(
                 Intent.FLAG_ACTIVITY_NEW_TASK or
@@ -115,14 +120,7 @@ class HomeOverlayService : Service() {
                     Intent.FLAG_ACTIVITY_SINGLE_TOP,
             )
             putExtra(AdOverlayActivity.EXTRA_FORMAT, adFormat)
-            putStringArrayListExtra(
-                AdOverlayActivity.EXTRA_FORMATS,
-                ArrayList(adFormats),
-            )
-            putStringArrayListExtra(
-                AdOverlayActivity.EXTRA_UNIT_IDS,
-                ArrayList(adUnitIds),
-            )
+            putExtra(AdOverlayActivity.EXTRA_AD_ATTEMPTS, adAttempts)
         }
         runCatching { startActivity(intent) }
             .onFailure { Log.w(TAG, "Could not start overlay ad activity", it) }

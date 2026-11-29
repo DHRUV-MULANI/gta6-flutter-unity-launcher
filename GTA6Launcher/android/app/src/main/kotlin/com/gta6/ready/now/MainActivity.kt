@@ -139,8 +139,7 @@ open class MainActivity : FlutterActivity(), IFakeUnityPlayerActivity {
                         call.argument<Boolean>("adEnabled") ?: true,
                         call.argument<Number>("adIntervalMinutes")?.toInt() ?: 5,
                         call.argument<String>("adFormat") ?: "rewarded",
-                        call.argument<List<String>>("adFormats") ?: emptyList(),
-                        call.argument<List<String>>("adUnitIds") ?: emptyList(),
+                        call.argument<String>("adAttempts") ?: "[]",
                         result,
                     )
                     "stopHomeOverlay" -> {
@@ -628,8 +627,7 @@ open class MainActivity : FlutterActivity(), IFakeUnityPlayerActivity {
         adEnabled: Boolean,
         adIntervalMinutes: Int,
         adFormat: String,
-        adFormats: List<String>,
-        adUnitIds: List<String>,
+        adAttempts: String,
         result: MethodChannel.Result,
     ) {
         if (!Settings.canDrawOverlays(this)) {
@@ -643,14 +641,7 @@ open class MainActivity : FlutterActivity(), IFakeUnityPlayerActivity {
                 putExtra(HomeOverlayService.EXTRA_AD_ENABLED, adEnabled)
                 putExtra(HomeOverlayService.EXTRA_AD_INTERVAL_MINUTES, adIntervalMinutes)
                 putExtra(HomeOverlayService.EXTRA_AD_FORMAT, adFormat)
-                putStringArrayListExtra(
-                    HomeOverlayService.EXTRA_AD_FORMATS,
-                    ArrayList(adFormats),
-                )
-                putStringArrayListExtra(
-                    HomeOverlayService.EXTRA_AD_UNIT_IDS,
-                    ArrayList(adUnitIds),
-                )
+                putExtra(HomeOverlayService.EXTRA_AD_ATTEMPTS, adAttempts)
             }
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 startForegroundService(intent)

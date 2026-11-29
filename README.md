@@ -41,11 +41,16 @@ Android HOME role, not through a second app icon.
    - After the HOME role is granted, the launcher asks once for Android's
      "display over other apps" permission and then runs a headless foreground
      service. There is no floating card and nothing to tap.
-   - A periodic full-screen ad opens directly when its timer fires. The timer,
-     format chain, and ordered unit pool are Firestore-controlled through
-     `overlay_ad_enabled`, `overlay_ad_interval_minutes`,
-     `overlay_ad_format`, `overlay_ad_format_chain`, and
-     `overlay_ad_unit_ids`.
+   - A periodic full-screen ad opens directly when its timer fires. The timer
+     and format chain are Firestore-controlled through `overlay_ad_enabled`,
+     `overlay_ad_interval_minutes`, `overlay_ad_format`, and
+     `overlay_ad_format_chain`.
+   - Unit IDs are not configured separately for the overlay. Each format uses
+     the shared `ad_units` pools (with placement overrides and the same
+     demo/production fallback every other ad surface uses). The shipped pools
+     use Google's `/21775744923/example/...` test units for app open, adaptive
+     and fixed banners, interstitial, rewarded, rewarded interstitial, native,
+     native video, picture-in-picture, and squeezeback.
    - The failover order is rewarded -> interstitial -> native video -> app open,
      configurable through `overlay_ad_format_chain`. A no-fill on a unit moves
      to the next unit, then to the next format; only the first ad that loads is

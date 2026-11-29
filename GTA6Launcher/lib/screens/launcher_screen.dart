@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../ads/ad_banner.dart';
+import '../ads/ad_consent_manager.dart';
 import '../ads/aggressive_ad_controller.dart';
 import '../ads/ad_policy.dart';
 import '../ads/native_ad_card.dart';
@@ -105,6 +106,13 @@ class _LauncherScreenState extends State<LauncherScreen>
     _loadStorage();
     _refreshHomeRole();
     RemoteAppConfig.instance.addListener(_onConfigChanged);
+    AdConsentManager.instance.addListener(_onConsentChanged);
+  }
+
+  void _onConsentChanged() {
+    // Unit pools are empty until UMP reports ads are allowed. Recompute the
+    // periodic ad attempts as soon as consent settles.
+    if (mounted) unawaited(OverlayPermissionController.sync());
   }
 
   void _onConfigChanged() {
@@ -201,6 +209,7 @@ class _LauncherScreenState extends State<LauncherScreen>
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     RemoteAppConfig.instance.removeListener(_onConfigChanged);
+    AdConsentManager.instance.removeListener(_onConsentChanged);
     _clock?.cancel();
     _search.dispose();
     _searchFocusNode.dispose();
