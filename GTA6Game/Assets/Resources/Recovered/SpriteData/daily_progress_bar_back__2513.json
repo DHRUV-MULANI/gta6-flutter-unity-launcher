@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2513",
+ "name": "daily_progress_bar_back",
+ "textureKey": "sharedassets1.assets::482",
+ "textureFile": "Textures/daily_progress_bar_back__482.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 164.0,
+  "height": 660.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

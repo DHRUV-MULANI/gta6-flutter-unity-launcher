@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::3005",
+ "name": "circle",
+ "textureKey": "sharedassets1.assets::923",
+ "textureFile": "Textures/circle__923.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 16.0,
+  "height": 16.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

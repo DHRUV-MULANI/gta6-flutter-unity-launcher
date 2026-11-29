@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::396",
+ "name": "Gradient",
+ "textureKey": "sharedassets2.assets::169",
+ "textureFile": "Textures/Gradient__169.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 64.0,
+  "height": 64.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

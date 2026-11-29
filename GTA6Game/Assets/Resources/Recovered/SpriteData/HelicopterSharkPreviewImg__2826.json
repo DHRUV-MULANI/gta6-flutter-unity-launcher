@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2826",
+ "name": "HelicopterSharkPreviewImg",
+ "textureKey": "sharedassets1.assets::764",
+ "textureFile": "Textures/HelicopterSharkPreviewImg__764.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

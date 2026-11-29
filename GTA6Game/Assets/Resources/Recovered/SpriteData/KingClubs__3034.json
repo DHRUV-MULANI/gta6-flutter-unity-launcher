@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::3034",
+ "name": "KingClubs",
+ "textureKey": "sharedassets1.assets::556",
+ "textureFile": "Textures/cards__556.png",
+ "rect": {
+  "x": 901.0,
+  "y": 304.0,
+  "width": 72.0,
+  "height": 96.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

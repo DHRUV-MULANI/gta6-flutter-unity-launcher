@@ -1,0 +1,27 @@
+{
+ "key": "sharedassets1.assets::261",
+ "name": "Cloud Layers",
+ "shader": "",
+ "colors": [],
+ "floats": [],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::897",
+   "textureName": "cloud_layers",
+   "file": "Textures/cloud_layers__897.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

@@ -1,0 +1,169 @@
+{
+ "key": "sharedassets2.assets::59",
+ "name": "GPS_PlayerMarkLine",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    0.019607843831181526,
+    0.8274510502815247,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Color1",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Color2",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorFlare",
+   "value": [
+    0.0,
+    0.5140185356140137,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_ColorMask",
+   "value": 15.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Direction",
+   "value": 0.01899999938905239
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_Stencil",
+   "value": 0.0
+  },
+  {
+   "name": "_StencilComp",
+   "value": 8.0
+  },
+  {
+   "name": "_StencilOp",
+   "value": 0.0
+  },
+  {
+   "name": "_StencilReadMask",
+   "value": 255.0
+  },
+  {
+   "name": "_StencilWriteMask",
+   "value": 255.0
+  },
+  {
+   "name": "_Strength",
+   "value": 0.20000000298023224
+  },
+  {
+   "name": "_Tiling",
+   "value": 10.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_UseUIAlphaClip",
+   "value": 0.0
+  },
+  {
+   "name": "_WarpScale",
+   "value": 0.0
+  },
+  {
+   "name": "_WarpTiling",
+   "value": 1.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [],
+ "renderQueue": -1,
+ "keywords": []
+}

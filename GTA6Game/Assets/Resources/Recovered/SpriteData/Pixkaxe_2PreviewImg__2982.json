@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2982",
+ "name": "Pixkaxe_2PreviewImg",
+ "textureKey": "sharedassets1.assets::901",
+ "textureFile": "Textures/Pixkaxe_2PreviewImg__901.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

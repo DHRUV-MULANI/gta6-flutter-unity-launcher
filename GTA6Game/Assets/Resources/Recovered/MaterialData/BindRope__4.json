@@ -1,0 +1,139 @@
+{
+ "key": "sharedassets2.assets::4",
+ "name": "BindRope",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    0.7452830076217651,
+    0.27772337198257446,
+    0.27772337198257446,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Cull",
+   "value": 2.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_LightIntensivity",
+   "value": 1.5
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_OffsetFactor",
+   "value": 0.0
+  },
+  {
+   "name": "_OffsetUnits",
+   "value": 0.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_ReflectIntensity",
+   "value": 1.0
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_UVOffsetX",
+   "value": 12.829999923706055
+  },
+  {
+   "name": "_UVOffsetY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::146",
+   "textureName": "rope_texture2095",
+   "file": "Textures/rope_texture2095__146.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    0.30000001192092896,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

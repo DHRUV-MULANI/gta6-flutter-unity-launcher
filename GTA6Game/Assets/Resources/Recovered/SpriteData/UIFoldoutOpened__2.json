@@ -1,0 +1,17 @@
+{
+ "key": "a674720496c1ed248a5b7ea3e22a11fd::2",
+ "name": "UIFoldoutOpened",
+ "textureKey": "a674720496c1ed248a5b7ea3e22a11fd::1",
+ "textureFile": "Textures/UIFoldoutOpened__1.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 11.0,
+  "height": 11.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

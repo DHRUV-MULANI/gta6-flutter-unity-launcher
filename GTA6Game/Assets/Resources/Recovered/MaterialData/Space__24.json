@@ -1,0 +1,32 @@
+{
+ "key": "sharedassets8.assets::24",
+ "name": "Space",
+ "shader": "",
+ "colors": [],
+ "floats": [
+  {
+   "name": "_Brightness",
+   "value": 0.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_CubeTex",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

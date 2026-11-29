@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "buildConfigurations": {
+          "android/app": {
+            "projectId": "__FIREBASE_PROJECT__",
+            "appId": "__FIREBASE_ANDROID_APP_ID__",
+            "fileOutput": "android/app/google-services.json"
+          }
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "__FIREBASE_PROJECT__",
+          "configurations": {
+            "android": "__FIREBASE_ANDROID_APP_ID__"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "default",
+    "rules": "firestore.rules"
+  },
+  "remoteconfig": {
+    "template": "remoteconfig.template.json"
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2624",
+ "name": "Screenshot_3",
+ "textureKey": "sharedassets1.assets::591",
+ "textureFile": "Textures/Screenshot_3__591.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 512.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

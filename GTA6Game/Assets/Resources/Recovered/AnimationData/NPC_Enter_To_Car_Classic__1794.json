@@ -1,0 +1,25 @@
+{
+ "key": "sharedassets1.assets::1794",
+ "name": "NPC_Enter_To_Car_Classic",
+ "legacy": false,
+ "sampleRate": 45.0,
+ "bounds": {
+  "center": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extent": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "positionCurves": 0,
+ "rotationCurves": 0,
+ "scaleCurves": 0,
+ "floatCurves": 0,
+ "eulerCurves": 0,
+ "events": 0,
+ "muscleClipSize": 14076
+}

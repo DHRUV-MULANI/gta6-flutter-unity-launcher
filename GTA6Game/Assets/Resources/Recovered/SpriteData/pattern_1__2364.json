@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2364",
+ "name": "pattern 1",
+ "textureKey": "sharedassets1.assets::334",
+ "textureFile": "Textures/pattern_1__334.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 512.0,
+  "height": 512.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

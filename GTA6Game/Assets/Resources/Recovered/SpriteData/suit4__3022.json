@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::3022",
+ "name": "suit4",
+ "textureKey": "sharedassets1.assets::292",
+ "textureFile": "Textures/mini_games__292.png",
+ "rect": {
+  "x": 36.0,
+  "y": 0.0,
+  "width": 183.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

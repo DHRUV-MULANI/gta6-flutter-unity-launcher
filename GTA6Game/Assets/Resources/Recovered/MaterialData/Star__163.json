@@ -1,0 +1,170 @@
+{
+ "key": "sharedassets1.assets::163",
+ "name": "Star",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ReflectColor",
+   "value": [
+    0.904411792755127,
+    0.7061015963554382,
+    0.279303640127182,
+    0.5
+   ]
+  },
+  {
+   "name": "_RimColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    0.3970588445663452,
+    0.3970588445663452,
+    0.3970588445663452,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_Blend",
+   "value": 0.5
+  },
+  {
+   "name": "_BrightnessMult",
+   "value": 1.0
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossLevel",
+   "value": 0.09000000357627869
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_Power",
+   "value": 0.009999999776482582
+  },
+  {
+   "name": "_RefLevel",
+   "value": 1.0
+  },
+  {
+   "name": "_RimPower",
+   "value": 1.0
+  },
+  {
+   "name": "_Shininess",
+   "value": 0.6010000109672546
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SpecularLevel",
+   "value": 0.2199999988079071
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::751",
+   "textureName": "star_active",
+   "file": "Textures/star_active__751.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

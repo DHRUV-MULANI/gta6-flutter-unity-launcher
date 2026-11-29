@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kept in sync with the default application label; Settings > Apps reads
+         the label using the system locale, not this per-app locale. -->
+    <string name="app_name">__APP_LABEL_UNLOCKED__</string>
+</resources>

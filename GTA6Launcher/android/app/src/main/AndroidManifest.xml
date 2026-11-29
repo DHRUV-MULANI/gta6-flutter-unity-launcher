@@ -1,0 +1,108 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Floating GTA 6 ad surface. Requested only from the launcher after the
+         HOME role is held; never used on the game path. -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- The floating ad card is a user-enabled foreground service. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <application
+        android:label="@string/app_name"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher"
+        android:localeConfig="@xml/locales_config">
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${admobApplicationId}" />
+
+        <!-- Game identity. Recents and the app drawer show GTA 6; Android
+             Settings reads the application label above, also GTA 6. -->
+        <activity
+            android:name="com.gta6.ready.now.MainActivity"
+            android:label="@string/game_name"
+            android:icon="@mipmap/ic_launcher"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:screenOrientation="sensorLandscape"
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Launcher identity. Same APK, separate task, own label and icon.
+             Once chosen as HOME this is what opens on the Home button. -->
+        <activity
+            android:name="com.gta6.ready.now.LauncherActivity"
+            android:label="@string/launcher_name"
+            android:icon="@mipmap/ic_launcher_launcher"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.gta6.ready.now.launcher"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"
+            android:theme="@style/LauncherTheme">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/LauncherTheme" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Floating GTA 6 ad card. Only started after the user grants
+             "display over other apps" from the launcher; it is never started on
+             the game path. -->
+        <service
+            android:name="com.gta6.ready.now.HomeOverlayService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-enabled floating GTA 6 ad shortcut" />
+        </service>
+
+        <!-- Ad-surface identity. Full-screen ads are served by the same package;
+             this alias gives them a distinct Screen Ads label/icon in task
+             surfaces without changing the GTA 6 application label in Settings. -->
+        <activity-alias
+            android:name="com.gta6.ready.now.AdsActivity"
+            android:targetActivity="com.gta6.ready.now.MainActivity"
+            android:label="@string/ads_name"
+            android:icon="@mipmap/ic_launcher_ads"
+            android:exported="false"
+            android:taskAffinity="com.gta6.ready.now.ads" />
+
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+    </queries>
+</manifest>

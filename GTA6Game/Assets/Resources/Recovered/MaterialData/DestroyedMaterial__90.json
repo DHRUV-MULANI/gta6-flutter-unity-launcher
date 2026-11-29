@@ -1,0 +1,158 @@
+{
+ "key": "sharedassets1.assets::90",
+ "name": "DestroyedMaterial",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    0.14150941371917725,
+    0.09532769024372101,
+    0.0901121273636818,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ReflectColor",
+   "value": [
+    0.16176468133926392,
+    0.16176468133926392,
+    0.16176468133926392,
+    0.5
+   ]
+  },
+  {
+   "name": "_RimColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    0.7573529481887817,
+    0.7573529481887817,
+    0.7573529481887817,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossLevel",
+   "value": 0.4699999988079071
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_RefLevel",
+   "value": 0.3499999940395355
+  },
+  {
+   "name": "_RimPower",
+   "value": 2.0399999618530273
+  },
+  {
+   "name": "_Shininess",
+   "value": 0.5130000114440918
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SpecularLevel",
+   "value": 0.11999999731779099
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::718",
+   "textureName": "DestroyedTexture",
+   "file": "Textures/DestroyedTexture__718.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

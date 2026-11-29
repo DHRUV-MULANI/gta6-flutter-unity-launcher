@@ -1,0 +1,60 @@
+{
+ "key": "sharedassets2.assets::12",
+ "name": "Blood05",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmisColor",
+   "value": [
+    0.20000000298023224,
+    0.20000000298023224,
+    0.20000000298023224,
+    0.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 0.866119384765625
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::72",
+   "textureName": "Blood05",
+   "file": "Textures/Blood05__72.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

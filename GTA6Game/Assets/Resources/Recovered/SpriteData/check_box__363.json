@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::363",
+ "name": "check_box",
+ "textureKey": "sharedassets2.assets::109",
+ "textureFile": "Textures/check_box__109.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 32.0,
+  "height": 32.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

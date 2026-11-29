@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets0.assets::28",
+ "name": "square_triangle_button_getgem",
+ "textureKey": "sharedassets0.assets::5",
+ "textureFile": "Textures/square_triangle_button_getgem__5.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 164.0,
+  "height": 164.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

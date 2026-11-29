@@ -1,0 +1,55 @@
+{
+ "key": "sharedassets2.assets::23",
+ "name": "FX_Realistic_IconTypeE",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_InvFade",
+   "value": 3.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::157",
+   "textureName": "solid",
+   "file": "Textures/solid__157.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

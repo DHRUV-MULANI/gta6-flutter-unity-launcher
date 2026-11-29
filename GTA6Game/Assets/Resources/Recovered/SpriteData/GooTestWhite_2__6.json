@@ -1,0 +1,17 @@
+{
+ "key": "bdad3cf3dd9714ade8c87ba5fe90551b::6",
+ "name": "GooTestWhite_2",
+ "textureKey": "bdad3cf3dd9714ade8c87ba5fe90551b::1",
+ "textureFile": "Textures/GooglePlayWordmarkWhite__1.png",
+ "rect": {
+  "x": 50.0,
+  "y": 28.0,
+  "width": 23.0,
+  "height": 20.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

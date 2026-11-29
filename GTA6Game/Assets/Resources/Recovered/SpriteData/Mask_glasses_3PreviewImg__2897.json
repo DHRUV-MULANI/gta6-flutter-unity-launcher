@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2897",
+ "name": "Mask_glasses_3PreviewImg",
+ "textureKey": "sharedassets1.assets::823",
+ "textureFile": "Textures/Mask_glasses_3PreviewImg__823.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

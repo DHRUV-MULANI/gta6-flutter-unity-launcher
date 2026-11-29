@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2948",
+ "name": "light_green",
+ "textureKey": "sharedassets1.assets::868",
+ "textureFile": "Textures/light_green__868.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

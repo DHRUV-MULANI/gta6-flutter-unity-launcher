@@ -1,0 +1,213 @@
+{
+ "key": "sharedassets1.assets::4",
+ "name": "Default-ParticleSystem",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_CameraFadeParams",
+   "value": [
+    0.0,
+    Infinity,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorAddSubDiff",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SoftParticleFadeParams",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BlendOp",
+   "value": 0.0
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_CameraFadingEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_CameraFarFadeDistance",
+   "value": 2.0
+  },
+  {
+   "name": "_CameraNearFadeDistance",
+   "value": 1.0
+  },
+  {
+   "name": "_ColorMode",
+   "value": 0.0
+  },
+  {
+   "name": "_Cull",
+   "value": 2.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DistortionBlend",
+   "value": 0.5
+  },
+  {
+   "name": "_DistortionEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_DistortionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_DistortionStrengthScaled",
+   "value": 0.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 10.0
+  },
+  {
+   "name": "_EmissionEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_FlipbookMode",
+   "value": 0.0
+  },
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  },
+  {
+   "name": "_LightingEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 2.0
+  },
+  {
+   "name": "_Shininess",
+   "value": 0.078125
+  },
+  {
+   "name": "_SoftParticlesEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_SoftParticlesFarFadeDistance",
+   "value": 1.0
+  },
+  {
+   "name": "_SoftParticlesNearFadeDistance",
+   "value": 0.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 5.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 0.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_BumpMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_EmissionMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::279",
+   "textureName": "Default-ParticleSystem",
+   "file": "Textures/Default-ParticleSystem__279.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": 3000,
+ "keywords": [
+  "_ALPHABLEND_ON"
+ ]
+}

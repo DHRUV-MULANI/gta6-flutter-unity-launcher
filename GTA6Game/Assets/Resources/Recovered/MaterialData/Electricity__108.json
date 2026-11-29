@@ -1,0 +1,51 @@
+{
+ "key": "sharedassets1.assets::108",
+ "name": "Electricity",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::570",
+   "textureName": "Electricity",
+   "file": "Textures/Electricity__570.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

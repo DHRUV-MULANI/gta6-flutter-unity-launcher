@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2534",
+ "name": "BlueAbibasJacketPreviewImg",
+ "textureKey": "sharedassets1.assets::508",
+ "textureFile": "Textures/BlueAbibasJacketPreviewImg__508.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

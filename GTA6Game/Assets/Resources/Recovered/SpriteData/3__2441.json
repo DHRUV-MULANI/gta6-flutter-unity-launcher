@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2441",
+ "name": "3",
+ "textureKey": "sharedassets1.assets::417",
+ "textureFile": "Textures/3__417.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 208.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 83.11688232421875
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c3f9a2f04563497bbe47c2de06acaa93::2",
+ "name": "WebshopWhite",
+ "textureKey": "c3f9a2f04563497bbe47c2de06acaa93::1",
+ "textureFile": "Textures/WebshopWhite__1.png",
+ "rect": {
+  "x": 1.036285161972046,
+  "y": 3.076120376586914,
+  "width": 37.92742919921875,
+  "height": 33.847755432128906
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

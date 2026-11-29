@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2702",
+ "name": "arrow2",
+ "textureKey": "sharedassets1.assets::655",
+ "textureFile": "Textures/arrow2__655.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 32.0,
+  "height": 32.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

@@ -1,0 +1,17 @@
+{
+ "key": "94b3bd9286d130c46a70080bf321205a::4",
+ "name": "Coda_3",
+ "textureKey": "94b3bd9286d130c46a70080bf321205a::1",
+ "textureFile": "Textures/Coda__1.png",
+ "rect": {
+  "x": 115.0,
+  "y": 0.0,
+  "width": 35.0,
+  "height": 40.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

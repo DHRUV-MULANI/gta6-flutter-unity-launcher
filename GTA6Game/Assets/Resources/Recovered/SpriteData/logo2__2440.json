@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2440",
+ "name": "logo2",
+ "textureKey": "sharedassets1.assets::416",
+ "textureFile": "Textures/logo2__416.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 88.99999237060547
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 61.37930679321289
+}

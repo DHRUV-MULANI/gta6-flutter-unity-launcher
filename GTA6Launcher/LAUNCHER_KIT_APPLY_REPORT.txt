@@ -1,0 +1,39 @@
+LAUNCHER_KIT apply report
+========================
+Applied at: 2026-11-26 22:43:33
+Target package: com.gta6.ready.now
+Kotlin package: com.gta6.ready.now
+Method channel: com.gta6.ready.now/platform
+Firebase project: gta6-ready-now-k9m3p7
+Database id: default
+Template version: 5.1.1
+
+Copied: 83
+Skipped identical: 6
+Backed up: 13
+Proposed only: 0
+Kept existing Firebase config: 2
+
+Proposed files (review and merge manually):
+  (none)
+
+Backups:
+  - .launcher_kit_backup/20261126-224333/android/app/src/main/kotlin/com/gta6/ready/now/MainActivity.kt
+  - .launcher_kit_backup/20261126-224333/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+  - .launcher_kit_backup/20261126-224333/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+  - .launcher_kit_backup/20261126-224333/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+  - .launcher_kit_backup/20261126-224333/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+  - .launcher_kit_backup/20261126-224333/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+  - .launcher_kit_backup/20261126-224333/android/app/src/main/res/values/styles.xml
+  - .launcher_kit_backup/20261126-224333/android/app/build.gradle.kts
+  - .launcher_kit_backup/20261126-224333/android/app/src/main/AndroidManifest.xml
+  - .launcher_kit_backup/20261126-224333/android/settings.gradle.kts
+  - .launcher_kit_backup/20261126-224333/lib/main.dart
+  - .launcher_kit_backup/20261126-224333/pubspec.lock
+  - .launcher_kit_backup/20261126-224333/pubspec.yaml
+
+Firebase files are never overwritten by this script. Regenerate:
+  - android/app/google-services.json
+  - lib/firebase_options.dart
+
+Source provenance is in LAUNCHER_KIT_SOURCE_TAG.txt

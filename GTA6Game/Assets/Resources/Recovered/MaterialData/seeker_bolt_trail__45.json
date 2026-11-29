@@ -1,0 +1,51 @@
+{
+ "key": "sharedassets2.assets::45",
+ "name": "seeker_bolt_trail",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 0.8642857074737549
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::153",
+   "textureName": "seeker_bolt_trail",
+   "file": "Textures/seeker_bolt_trail__153.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

@@ -1,0 +1,131 @@
+{
+ "key": "sharedassets1.assets::46",
+ "name": "Flora_tropic",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_AlphaCutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Cull",
+   "value": 0.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.2939999997615814
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_Turbulence",
+   "value": 0.10000000149011612
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_WindSpeed",
+   "value": 1.0
+  },
+  {
+   "name": "_WindStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_AtlasVegetationRGBA",
+   "key": "sharedassets1.assets::470",
+   "textureName": "Alpha",
+   "file": "Textures/Alpha__470.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": 2453,
+ "keywords": []
+}

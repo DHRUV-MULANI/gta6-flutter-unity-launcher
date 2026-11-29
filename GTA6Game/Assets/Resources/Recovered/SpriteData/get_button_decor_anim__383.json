@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::383",
+ "name": "get_button_decor_anim",
+ "textureKey": "sharedassets2.assets::144",
+ "textureFile": "Textures/get_button_decor_anim__144.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 64.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

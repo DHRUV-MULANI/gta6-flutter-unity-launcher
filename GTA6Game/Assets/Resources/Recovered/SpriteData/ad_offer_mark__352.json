@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::352",
+ "name": "ad_offer_mark",
+ "textureKey": "sharedassets2.assets::95",
+ "textureFile": "Textures/ad_offer_mark__95.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 412.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

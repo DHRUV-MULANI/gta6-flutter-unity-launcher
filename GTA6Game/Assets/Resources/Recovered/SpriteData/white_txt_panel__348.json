@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::348",
+ "name": "white_txt_panel",
+ "textureKey": "sharedassets2.assets::88",
+ "textureFile": "Textures/white_txt_panel__88.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 76.0,
+  "height": 80.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

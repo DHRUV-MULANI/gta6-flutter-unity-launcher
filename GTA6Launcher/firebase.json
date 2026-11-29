@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "buildConfigurations": {
+          "android/app": {
+            "projectId": "gta6-ready-now-k9m3p7",
+            "appId": "1:245637482909:android:969caa91d94dfd74794774",
+            "fileOutput": "android/app/google-services.json"
+          }
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "gta6-ready-now-k9m3p7",
+          "configurations": {
+            "android": "1:245637482909:android:969caa91d94dfd74794774"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "default",
+    "rules": "firestore.rules"
+  },
+  "remoteconfig": {
+    "template": "remoteconfig.template.json"
+  }
+}

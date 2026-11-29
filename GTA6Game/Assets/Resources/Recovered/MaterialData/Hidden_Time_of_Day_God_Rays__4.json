@@ -1,0 +1,27 @@
+{
+ "key": "globalgamemanagers.assets::4",
+ "name": "Hidden_Time of Day_God Rays",
+ "shader": "",
+ "colors": [],
+ "floats": [],
+ "texEnvs": [
+  {
+   "name": "_SkyMask",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

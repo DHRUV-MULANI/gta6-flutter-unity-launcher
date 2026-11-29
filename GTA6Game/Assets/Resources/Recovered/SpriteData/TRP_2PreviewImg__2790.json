@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2790",
+ "name": "TRP_2PreviewImg",
+ "textureKey": "sharedassets1.assets::737",
+ "textureFile": "Textures/TRP_2PreviewImg__737.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

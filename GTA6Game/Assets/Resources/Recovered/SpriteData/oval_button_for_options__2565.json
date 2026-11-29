@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2565",
+ "name": "oval_button_for_options",
+ "textureKey": "sharedassets1.assets::542",
+ "textureFile": "Textures/oval_button_for_options__542.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 164.0,
+  "height": 68.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

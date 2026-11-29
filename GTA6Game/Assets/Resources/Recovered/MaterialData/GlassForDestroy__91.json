@@ -1,0 +1,166 @@
+{
+ "key": "sharedassets1.assets::91",
+ "name": "GlassForDestroy",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_AlphaIntensity",
+   "value": [
+    0.21568629145622253,
+    0.2196078598499298,
+    0.22352942824363708,
+    0.42500001192092896
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_CubeReflectionMin",
+   "value": 0.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 10.0
+  },
+  {
+   "name": "_FreezeAmount",
+   "value": 0.0
+  },
+  {
+   "name": "_FreezeDiffMin",
+   "value": 0.25
+  },
+  {
+   "name": "_Freeze_effect",
+   "value": 1.0
+  },
+  {
+   "name": "_Gloss",
+   "value": 0.2800000011920929
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 1.0
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 3.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_StaticReflectionIntensity",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_UnityFogOn",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 0.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_Cube",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_FreezeTex",
+   "key": "sharedassets0.assets::7",
+   "textureName": "iceTex2",
+   "file": "Textures/iceTex2__7.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": [
+  "FREEZE_EFFECT"
+ ]
+}

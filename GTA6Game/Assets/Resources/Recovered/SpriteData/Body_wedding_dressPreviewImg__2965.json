@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2965",
+ "name": "Body_wedding_dressPreviewImg",
+ "textureKey": "sharedassets1.assets::884",
+ "textureFile": "Textures/Body_wedding_dressPreviewImg__884.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

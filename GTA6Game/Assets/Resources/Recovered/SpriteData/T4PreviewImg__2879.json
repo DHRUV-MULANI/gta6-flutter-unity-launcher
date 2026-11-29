@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2879",
+ "name": "T4PreviewImg",
+ "textureKey": "sharedassets1.assets::805",
+ "textureFile": "Textures/T4PreviewImg__805.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 50.0
+}

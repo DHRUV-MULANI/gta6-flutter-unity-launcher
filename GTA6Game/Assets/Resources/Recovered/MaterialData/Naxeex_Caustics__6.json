@@ -1,0 +1,72 @@
+{
+ "key": "globalgamemanagers.assets::6",
+ "name": "Naxeex_Caustics",
+ "shader": "",
+ "colors": [],
+ "floats": [
+  {
+   "name": "_BlendDistance",
+   "value": 3.0
+  },
+  {
+   "name": "_CausticsFadeRadius",
+   "value": 0.4399999976158142
+  },
+  {
+   "name": "_CausticsFadeStrength",
+   "value": 0.7900000214576721
+  },
+  {
+   "name": "_CausticsScale",
+   "value": 5.0
+  },
+  {
+   "name": "_CausticsSpeed",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_CausticsStrength",
+   "value": 1.5
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_Size",
+   "value": 0.5
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 2.0
+  },
+  {
+   "name": "_UpperMask",
+   "value": -1.399999976158142
+  },
+  {
+   "name": "_WaterLevel",
+   "value": -1.3200000524520874
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_CausticMap",
+   "key": "globalgamemanagers.assets::49",
+   "textureName": "caustic_001",
+   "file": "Textures/caustic_001__49.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

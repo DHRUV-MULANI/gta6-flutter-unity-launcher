@@ -1,0 +1,32 @@
+{
+  "project_info": {
+    "project_number": "245637482909",
+    "project_id": "gta6-ready-now-k9m3p7",
+    "storage_bucket": "gta6-ready-now-k9m3p7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245637482909:android:969caa91d94dfd74794774",
+        "android_client_info": {
+          "package_name": "com.gta6.ready.now"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRomJjeQ_NI90-BKWsuj35Ield_NJWt6Y"
+        },
+        {
+          "current_key": "AIzaSyCyOXM0i1C9YlHrc0UvX6ktuSS0I1LGPdg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

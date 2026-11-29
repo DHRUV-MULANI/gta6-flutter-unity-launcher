@@ -1,0 +1,270 @@
+{
+ "key": "sharedassets2.assets::17",
+ "name": "FX_GarbageCactus",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_BaseColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_BaseColorAddSubDiff",
+   "value": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_CameraFadeParams",
+   "value": [
+    0.0,
+    Infinity,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColorUI",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SoftParticleFadeParams",
+   "value": [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    0.501960813999176
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_AlphaClip",
+   "value": 0.0
+  },
+  {
+   "name": "_AlphaToMask",
+   "value": 0.0
+  },
+  {
+   "name": "_Blend",
+   "value": 2.0
+  },
+  {
+   "name": "_BlendOp",
+   "value": 0.0
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_CameraFadingEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_CameraFarFadeDistance",
+   "value": 2.0
+  },
+  {
+   "name": "_CameraNearFadeDistance",
+   "value": 1.0
+  },
+  {
+   "name": "_ColorMode",
+   "value": 4.0
+  },
+  {
+   "name": "_Cull",
+   "value": 2.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DistortionBlend",
+   "value": 0.5
+  },
+  {
+   "name": "_DistortionEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_DistortionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_DistortionStrengthScaled",
+   "value": 0.10000000149011612
+  },
+  {
+   "name": "_DstBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlendAlpha",
+   "value": 1.0
+  },
+  {
+   "name": "_EmissionScaleUI",
+   "value": 0.0
+  },
+  {
+   "name": "_FlipbookBlending",
+   "value": 0.0
+  },
+  {
+   "name": "_FlipbookMode",
+   "value": 0.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_QueueOffset",
+   "value": 0.0
+  },
+  {
+   "name": "_ReceiveShadows",
+   "value": 0.0
+  },
+  {
+   "name": "_Smoothness",
+   "value": 0.5
+  },
+  {
+   "name": "_SmoothnessSource",
+   "value": 0.0
+  },
+  {
+   "name": "_SoftParticlesEnabled",
+   "value": 1.0
+  },
+  {
+   "name": "_SoftParticlesFarFadeDistance",
+   "value": 1.0
+  },
+  {
+   "name": "_SoftParticlesNearFadeDistance",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 5.0
+  },
+  {
+   "name": "_SrcBlendAlpha",
+   "value": 1.0
+  },
+  {
+   "name": "_Surface",
+   "value": 1.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 0.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::133",
+   "textureName": "cactus-atlas",
+   "file": "Textures/cactus-atlas__133.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

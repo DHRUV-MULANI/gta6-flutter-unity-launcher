@@ -1,0 +1,27 @@
+{
+ "key": "sharedassets2.assets::52",
+ "name": "eff_glitter_2",
+ "shader": "",
+ "colors": [],
+ "floats": [],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::131",
+   "textureName": "Eff_Glitter2",
+   "file": "Textures/Eff_Glitter2__131.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

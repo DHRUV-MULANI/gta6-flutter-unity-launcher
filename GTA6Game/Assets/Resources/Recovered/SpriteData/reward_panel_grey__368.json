@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::368",
+ "name": "reward_panel_grey",
+ "textureKey": "sharedassets2.assets::121",
+ "textureFile": "Textures/reward_panel_grey__121.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 296.0,
+  "height": 332.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

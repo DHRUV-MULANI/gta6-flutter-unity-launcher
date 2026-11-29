@@ -1,0 +1,59 @@
+{
+ "key": "sharedassets1.assets::120",
+ "name": "Glow",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 0.7322388291358948
+  },
+  {
+   "name": "_TexCoordScrollX",
+   "value": 1.0
+  },
+  {
+   "name": "_TexCoordScrollY",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::595",
+   "textureName": "Glow",
+   "file": "Textures/Glow__595.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

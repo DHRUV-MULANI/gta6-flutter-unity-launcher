@@ -1,0 +1,96 @@
+{
+  "override_enabled": true,
+  "ads_enabled": true,
+  "ad_timeout_seconds": 180,
+  "gap_between_ads_seconds": 0,
+  "max_ads_per_trigger": 5,
+  "startup_ad_enabled": true,
+  "startup_ad_type": "app_open",
+  "startup_ad_chain": ["app_open", "interstitial", "rewarded"],
+  "swipe_ad_enabled": true,
+  "swipe_ad_every": 1,
+  "swipe_ad_cooldown_seconds": 0,
+  "swipe_ad_type": "rewarded",
+  "triggers": {
+    "startup": {
+      "enabled": true,
+      "ad_type": "app_open",
+      "chain": ["app_open", "interstitial", "rewarded", "rewarded_interstitial"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "app_launch": {
+      "enabled": true,
+      "ad_type": "app_open",
+      "chain": ["app_open", "interstitial", "rewarded", "rewarded_interstitial"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "home_return": {
+      "enabled": true,
+      "ad_type": "interstitial",
+      "chain": ["interstitial", "rewarded", "app_open", "rewarded_interstitial"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "resume": {
+      "enabled": true,
+      "ad_type": "interstitial",
+      "chain": ["interstitial", "rewarded", "app_open"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "swipe_to_google": {
+      "enabled": true,
+      "ad_type": "rewarded",
+      "chain": ["rewarded", "rewarded_interstitial", "interstitial"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "swipe_to_home": {
+      "enabled": true,
+      "ad_type": "rewarded_interstitial",
+      "chain": ["rewarded_interstitial", "rewarded", "interstitial"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "swipe_to_widgets": {
+      "enabled": true,
+      "ad_type": "interstitial",
+      "chain": ["interstitial", "app_open", "rewarded"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "game_start": {
+      "enabled": true,
+      "ad_type": "interstitial",
+      "chain": ["interstitial", "rewarded", "app_open", "rewarded_interstitial"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "game_mission_complete": {
+      "enabled": true,
+      "ad_type": "rewarded",
+      "chain": ["rewarded", "interstitial", "rewarded_interstitial", "app_open"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    },
+    "game_wanted": {
+      "enabled": true,
+      "ad_type": "rewarded_interstitial",
+      "chain": ["rewarded_interstitial", "rewarded", "interstitial", "app_open"],
+      "cooldown_seconds": 0,
+      "max_ads": 5,
+      "rewarded_every": 1
+    }
+  }
+}

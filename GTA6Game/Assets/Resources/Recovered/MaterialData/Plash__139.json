@@ -1,0 +1,365 @@
+{
+ "key": "sharedassets1.assets::139",
+ "name": "Plash",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Color0",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "name": "_Color1",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorVar0",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorVar1",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DiffColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DiffColor1",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_Flip",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_RendererColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Rimlightcolor",
+   "value": [
+    0.0,
+    0.834482729434967,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "PixelSnap",
+   "value": 0.0
+  },
+  {
+   "name": "_Amplitude",
+   "value": 0.04500000178813934
+  },
+  {
+   "name": "_Amplitude2",
+   "value": 1.0
+  },
+  {
+   "name": "_AnimSpeed",
+   "value": 20.0
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_ColorMask",
+   "value": 15.0
+  },
+  {
+   "name": "_ContractionAmount",
+   "value": 5.0
+  },
+  {
+   "name": "_CubeReflectionMin",
+   "value": 0.05000000074505806
+  },
+  {
+   "name": "_Cull",
+   "value": 0.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DinamicShadowMin",
+   "value": 0.4000000059604645
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_Emission",
+   "value": 1.0
+  },
+  {
+   "name": "_EmissionGain",
+   "value": 0.30000001192092896
+  },
+  {
+   "name": "_EmissiveIntensity",
+   "value": 1.2999999523162842
+  },
+  {
+   "name": "_EnableExternalAlpha",
+   "value": 0.0
+  },
+  {
+   "name": "_EnableLM",
+   "value": 0.0
+  },
+  {
+   "name": "_FadeOutDistFar",
+   "value": 10000.0
+  },
+  {
+   "name": "_FadeOutDistNear",
+   "value": 10.0
+  },
+  {
+   "name": "_FreezeAmount",
+   "value": 0.0
+  },
+  {
+   "name": "_FreezeDiffMin",
+   "value": 0.25
+  },
+  {
+   "name": "_Freeze_effect",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_MulColorOn",
+   "value": 0.0
+  },
+  {
+   "name": "_Multiplier",
+   "value": 1.0
+  },
+  {
+   "name": "_NormalIntensity",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_OffsetFactor",
+   "value": 0.0
+  },
+  {
+   "name": "_OffsetUnits",
+   "value": 0.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_Progress",
+   "value": 0.0
+  },
+  {
+   "name": "_ReflectIntensity",
+   "value": 1.0
+  },
+  {
+   "name": "_Rimlightbias",
+   "value": 0.0
+  },
+  {
+   "name": "_Rimlightscale",
+   "value": 1.0
+  },
+  {
+   "name": "_RollSpeed",
+   "value": 0.03999999910593033
+  },
+  {
+   "name": "_ShineLocation",
+   "value": 0.0
+  },
+  {
+   "name": "_ShineWidth",
+   "value": 0.009999999776482582
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SpecularIntensity",
+   "value": 0.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_StaticReflectionIntensity",
+   "value": 1.0
+  },
+  {
+   "name": "_Stencil",
+   "value": 0.0
+  },
+  {
+   "name": "_StencilComp",
+   "value": 8.0
+  },
+  {
+   "name": "_StencilOp",
+   "value": 0.0
+  },
+  {
+   "name": "_StencilReadMask",
+   "value": 255.0
+  },
+  {
+   "name": "_StencilWriteMask",
+   "value": 255.0
+  },
+  {
+   "name": "_UVOffsetX",
+   "value": 0.0
+  },
+  {
+   "name": "_UVOffsetY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_UseUIAlphaClip",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::295",
+   "textureName": "Plash",
+   "file": "Textures/Plash__295.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

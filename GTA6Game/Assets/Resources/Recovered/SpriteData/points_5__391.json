@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::391",
+ "name": "points_5",
+ "textureKey": "sharedassets2.assets::160",
+ "textureFile": "Textures/points_5__160.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

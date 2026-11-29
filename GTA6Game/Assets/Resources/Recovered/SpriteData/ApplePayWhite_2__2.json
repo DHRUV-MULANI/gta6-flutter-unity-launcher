@@ -1,0 +1,17 @@
+{
+ "key": "0156c4509ffa2c544aba0c0a9e69ba6b::2",
+ "name": "ApplePayWhite_2",
+ "textureKey": "0156c4509ffa2c544aba0c0a9e69ba6b::1",
+ "textureFile": "Textures/ApplePayWhite__1.png",
+ "rect": {
+  "x": 66.0,
+  "y": 8.0,
+  "width": 25.0,
+  "height": 29.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

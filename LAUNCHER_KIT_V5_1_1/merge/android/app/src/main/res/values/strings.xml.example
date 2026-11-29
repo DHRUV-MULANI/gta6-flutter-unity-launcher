@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings > Apps reads this application label with the system locale, so
+         a per-app locale cannot change it at runtime. It stays "__APP_LABEL_UNLOCKED__";
+         the pre-setup launcher entry is labelled by DownloaderAlias instead. -->
+    <string name="app_name">__APP_LABEL_UNLOCKED__</string>
+</resources>

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::341",
+ "name": "time_bonus",
+ "textureKey": "sharedassets2.assets::75",
+ "textureFile": "Textures/time_bonus__75.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 64.0,
+  "height": 64.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

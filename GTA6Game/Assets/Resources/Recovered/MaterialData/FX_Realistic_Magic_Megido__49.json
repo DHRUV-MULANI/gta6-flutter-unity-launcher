@@ -1,0 +1,46 @@
+{
+ "key": "sharedassets2.assets::49",
+ "name": "FX_Realistic_Magic_Megido",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_DistortX",
+   "value": 0.75
+  },
+  {
+   "name": "_DistortY",
+   "value": 0.9285714030265808
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::66",
+   "textureName": "eeee",
+   "file": "Textures/eeee__66.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

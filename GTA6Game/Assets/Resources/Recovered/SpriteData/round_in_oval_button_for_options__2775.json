@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2775",
+ "name": "round_in_oval_button_for_options",
+ "textureKey": "sharedassets1.assets::723",
+ "textureFile": "Textures/round_in_oval_button_for_options__723.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 74.0,
+  "height": 68.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

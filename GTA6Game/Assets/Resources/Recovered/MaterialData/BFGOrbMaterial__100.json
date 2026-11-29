@@ -1,0 +1,331 @@
+{
+ "key": "sharedassets1.assets::100",
+ "name": "BFGOrbMaterial",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_AddColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_CameraFadeParams",
+   "value": [
+    0.0,
+    Infinity,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorAddSubDiff",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_ColorVar0",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorVar1",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DiffColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DiffColor1",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_MainSpeed",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_NoiseSpeed",
+   "value": [
+    0.20000000298023224,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_Rimlightcolor",
+   "value": [
+    0.0,
+    0.834482729434967,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SoftParticleFadeParams",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BlendOp",
+   "value": 0.0
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_CameraFadingEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_CameraFarFadeDistance",
+   "value": 2.0
+  },
+  {
+   "name": "_CameraNearFadeDistance",
+   "value": 1.0
+  },
+  {
+   "name": "_ColorMode",
+   "value": 0.0
+  },
+  {
+   "name": "_CubeReflectionMin",
+   "value": 0.05000000074505806
+  },
+  {
+   "name": "_Cull",
+   "value": 2.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DistortionBlend",
+   "value": 0.5
+  },
+  {
+   "name": "_DistortionEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_DistortionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_DistortionStrengthScaled",
+   "value": 0.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_EmissionEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_FlipbookMode",
+   "value": 0.0
+  },
+  {
+   "name": "_FreezeAmount",
+   "value": 0.0
+  },
+  {
+   "name": "_FreezeDiffMin",
+   "value": 0.25
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  },
+  {
+   "name": "_LightingEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_NoiseOffset",
+   "value": 0.0
+  },
+  {
+   "name": "_NoisePower",
+   "value": 1.0980960130691528
+  },
+  {
+   "name": "_NoiseTilling",
+   "value": 0.8948829770088196
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_Rimlightbias",
+   "value": 0.0
+  },
+  {
+   "name": "_Rimlightscale",
+   "value": 1.0
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SoftParticlesEnabled",
+   "value": 0.0
+  },
+  {
+   "name": "_SoftParticlesFarFadeDistance",
+   "value": 1.0
+  },
+  {
+   "name": "_SoftParticlesNearFadeDistance",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_StaticReflectionIntensity",
+   "value": 1.0
+  },
+  {
+   "name": "_UVOffsetX",
+   "value": 0.0
+  },
+  {
+   "name": "_UVOffsetY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::858",
+   "textureName": "round_progress_bar_armor",
+   "file": "Textures/round_progress_bar_armor__858.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

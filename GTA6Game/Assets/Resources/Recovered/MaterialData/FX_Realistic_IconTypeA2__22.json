@@ -1,0 +1,51 @@
+{
+ "key": "sharedassets2.assets::22",
+ "name": "FX_Realistic_IconTypeA2",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::164",
+   "textureName": "FX_Realistic_IconTypeA2",
+   "file": "Textures/FX_Realistic_IconTypeA2__164.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

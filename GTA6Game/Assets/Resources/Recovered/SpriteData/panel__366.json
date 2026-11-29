@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::366",
+ "name": "panel",
+ "textureKey": "sharedassets2.assets::114",
+ "textureFile": "Textures/panel__114.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

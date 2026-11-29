@@ -1,0 +1,54 @@
+{
+ "key": "sharedassets1.assets::88",
+ "name": "BeaconLights",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    0.0,
+    0.05701780319213867,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_ContractionAmount",
+   "value": 0.10000000149011612
+  },
+  {
+   "name": "_FadeOutDistFar",
+   "value": 100.0
+  },
+  {
+   "name": "_FadeOutDistNear",
+   "value": 2.5999999046325684
+  },
+  {
+   "name": "_Multiplier",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::927",
+   "textureName": "m_blikace_01",
+   "file": "Textures/m_blikace_01__927.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

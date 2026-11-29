@@ -1,0 +1,51 @@
+{
+ "key": "sharedassets1.assets::135",
+ "name": "plasma_gun_flames_003",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 3.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::309",
+   "textureName": "plasma_gun_flames_01",
+   "file": "Textures/plasma_gun_flames_01__309.png",
+   "offset": [
+    0.2800000011920929,
+    0.30000001192092896,
+    0.0
+   ],
+   "scale": [
+    0.30000001192092896,
+    0.4000000059604645,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

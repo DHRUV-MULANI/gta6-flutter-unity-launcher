@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::365",
+ "name": "smiling_rate5",
+ "textureKey": "sharedassets2.assets::113",
+ "textureFile": "Textures/smiling_rate5__113.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 25.0
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::347",
+ "name": "progress_bar_hp",
+ "textureKey": "sharedassets2.assets::87",
+ "textureFile": "Textures/progress_bar_hp__87.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 32.0,
+  "height": 32.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5092483162879944
+ },
+ "pixelsPerUnit": 100.0
+}

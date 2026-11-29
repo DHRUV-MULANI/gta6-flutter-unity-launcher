@@ -1,0 +1,55 @@
+{
+ "key": "sharedassets2.assets::43",
+ "name": "railgun_spark",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_InvFade",
+   "value": 3.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::82",
+   "textureName": "railgun_spark",
+   "file": "Textures/railgun_spark__82.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

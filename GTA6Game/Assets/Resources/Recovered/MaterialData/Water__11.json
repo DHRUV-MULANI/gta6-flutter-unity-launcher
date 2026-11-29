@@ -1,0 +1,372 @@
+{
+ "key": "sharedassets8.assets::11",
+ "name": "Water",
+ "shader": "",
+ "colors": [
+  {
+   "name": "WaveSpeed",
+   "value": [
+    1.0,
+    1.0,
+    31.0,
+    77.0
+   ]
+  },
+  {
+   "name": "_AlphaIntensity",
+   "value": [
+    0.625,
+    0.625,
+    0.625,
+    1.0
+   ]
+  },
+  {
+   "name": "_Ambient",
+   "value": [
+    0.0,
+    0.0,
+    0.10000000149011612,
+    0.0
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    0.41960784792900085,
+    0.6549019813537598,
+    0.8313725590705872,
+    0.9411764740943909
+   ]
+  },
+  {
+   "name": "_ColorVar0",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorVar1",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_CubeColor",
+   "value": [
+    0.1921568661928177,
+    0.3490196168422699,
+    0.48235294222831726,
+    1.0
+   ]
+  },
+  {
+   "name": "_DepthColor",
+   "value": [
+    0.0,
+    0.5671353340148926,
+    1.0,
+    0.9411764740943909
+   ]
+  },
+  {
+   "name": "_DiffColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DiffColor1",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_FoamColor",
+   "value": [
+    0.886274516582489,
+    0.9333333373069763,
+    0.95686274766922,
+    1.0
+   ]
+  },
+  {
+   "name": "_Rimlightcolor",
+   "value": [
+    0.0,
+    0.19811320304870605,
+    0.09908059984445572,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Speeds",
+   "value": [
+    0.10000000149011612,
+    0.20000000298023224,
+    0.10000000149011612,
+    0.30000001192092896
+   ]
+  },
+  {
+   "name": "_horizonColor",
+   "value": [
+    0.6650943756103516,
+    0.8477701544761658,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_BumpStrength",
+   "value": 0.6919999718666077
+  },
+  {
+   "name": "_CubeReflectionMin",
+   "value": 0.05000000074505806
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_Depth",
+   "value": 2.0
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DinamicShadowMin",
+   "value": 0.4000000059604645
+  },
+  {
+   "name": "_Distortion",
+   "value": 58.29999923706055
+  },
+  {
+   "name": "_DistortionQuality",
+   "value": 0.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_EdgeFade",
+   "value": 1.1299999952316284
+  },
+  {
+   "name": "_EnableFog",
+   "value": 1.0
+  },
+  {
+   "name": "_EnableLM",
+   "value": 0.0
+  },
+  {
+   "name": "_FOAM",
+   "value": 1.0
+  },
+  {
+   "name": "_FoamSize",
+   "value": 0.6000000238418579
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_MulColorOn",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_OffsetFactor",
+   "value": -1.0
+  },
+  {
+   "name": "_OffsetUnits",
+   "value": -1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_ReflectIntensity",
+   "value": 1.0
+  },
+  {
+   "name": "_Reflection",
+   "value": 1.0
+  },
+  {
+   "name": "_ReflectionType",
+   "value": 3.0
+  },
+  {
+   "name": "_RimPower",
+   "value": 3.0
+  },
+  {
+   "name": "_Rimlightbias",
+   "value": 0.0
+  },
+  {
+   "name": "_Rimlightscale",
+   "value": 1.0
+  },
+  {
+   "name": "_Smoothness",
+   "value": 0.9200000166893005
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_StaticReflectionIntensity",
+   "value": 1.0399999618530273
+  },
+  {
+   "name": "_UVOffsetX",
+   "value": 0.0
+  },
+  {
+   "name": "_UVOffsetY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_WaveScale",
+   "value": 0.12269999831914902
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_BumpMap",
+   "key": "sharedassets1.assets::810",
+   "textureName": "Water_waves_2",
+   "file": "Textures/Water_waves_2__810.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    5.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_Cube",
+   "key": "sharedassets0.assets::15",
+   "textureName": "Water_Cubemap",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_FoamTex",
+   "key": "sharedassets0.assets::9",
+   "textureName": "Water_foam_type_2",
+   "file": "Textures/Water_foam_type_2__9.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    10.0,
+    10.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": [
+  "_DEPTHFOG_ON",
+  "_FOAM_ON"
+ ]
+}

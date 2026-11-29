@@ -1,0 +1,62 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.iml
+.idea/
+.vscode/
+
+# Agent/index tooling
+.prowl/
+.claude/
+.opencode/
+.cursor/
+
+# Flutter build outputs
+GTA6Launcher/.dart_tool/
+GTA6Launcher/build/
+GTA6Launcher/.flutter-plugins*
+GTA6Launcher/.metadata
+
+# Gradle build outputs and caches
+GTA6Launcher/android/.gradle/
+GTA6Launcher/android/build/
+GTA6Launcher/android/app/build/
+GTA6Launcher/android/unityLibrary/build/
+GTA6Launcher/android/unityLibrary/symbols/
+GTA6Launcher/android/unityLibrary/src/main/jniLibs/
+GTA6Launcher/android/unityLibrary/src/main/Il2CppOutputProject/
+GTA6Launcher/android/unityLibrary/src/main/assets/bin/Data/
+
+# Unity generated/local state
+GTA6Game/Library/
+GTA6Game/Builds/
+GTA6Game/Logs/
+GTA6Game/Temp/
+GTA6Game/Obj/
+GTA6Game/.utmp/
+GTA6Game/UserSettings/
+GTA6Game/*.csproj
+GTA6Game/*.sln
+GTA6Game/*.user
+GTA6Game/*.bootsnapper
+
+# Recovered/generated game data. The shipped Unity scene rebuilds these from
+# the local recovered source; they are intentionally not part of the repo.
+GTA6Game/Assets/Resources/Recovered/Audio/
+GTA6Game/Assets/Resources/Recovered/Meshes/
+GTA6Game/Assets/Resources/Recovered/Textures/
+GTA6Game/Assets/Resources/Recovered/*.asset
+
+# Reverse-engineering workspaces and large binaries
+analysis/
+extracted/
+Vegas Crime Simulator.zip
+*.apk
+*.aab
+*.unitypackage
+*.mp4
+*.il2cpp
+
+# Keep the small, required bundled sounds.
+!GTA6Launcher/android/app/src/main/res/raw/gta6_music.mp3
+!GTA6Launcher/android/app/src/main/res/raw/gta_swipe.wav

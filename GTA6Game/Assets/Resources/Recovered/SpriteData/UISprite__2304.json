@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2304",
+ "name": "UISprite",
+ "textureKey": "sharedassets1.assets::280",
+ "textureFile": "Textures/UISprite__280.png",
+ "rect": {
+  "x": 0.02675098180770874,
+  "y": 0.051316678524017334,
+  "width": 31.94649887084961,
+  "height": 31.89736557006836
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 200.0
+}

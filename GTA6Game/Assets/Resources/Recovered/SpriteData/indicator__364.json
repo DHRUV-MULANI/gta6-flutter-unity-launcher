@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::364",
+ "name": "indicator",
+ "textureKey": "sharedassets2.assets::112",
+ "textureFile": "Textures/indicator__112.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 112.0,
+  "height": 32.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

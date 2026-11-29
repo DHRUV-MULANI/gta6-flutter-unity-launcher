@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::407",
+ "name": "BIKE1",
+ "textureKey": "sharedassets1.assets::559",
+ "textureFile": "Textures/blobshadow__559.png",
+ "rect": {
+  "x": 112.0,
+  "y": 297.0,
+  "width": 72.0,
+  "height": 104.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

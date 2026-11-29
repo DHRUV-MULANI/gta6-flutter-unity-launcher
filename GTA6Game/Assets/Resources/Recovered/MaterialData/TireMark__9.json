@@ -1,0 +1,156 @@
+{
+ "key": "sharedassets2.assets::9",
+ "name": "TireMark",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmisColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.9999999403953552
+   ]
+  },
+  {
+   "name": "_EmissionColorUI",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColorWithMapUI",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    0.20000000298023224,
+    0.20000000298023224,
+    0.20000000298023224,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.04716980457305908,
+    0.04071732982993126,
+    0.04071732982993126,
+    0.5882353186607361
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_AlphaTestRef",
+   "value": 0.5
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 10.0
+  },
+  {
+   "name": "_EmissionScaleUI",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.0
+  },
+  {
+   "name": "_InvFade",
+   "value": 3.0
+  },
+  {
+   "name": "_Lightmapping",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 2.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 5.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 0.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::77",
+   "textureName": "TireMark",
+   "file": "Textures/TireMark__77.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

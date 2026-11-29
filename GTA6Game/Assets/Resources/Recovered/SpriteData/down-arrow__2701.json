@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2701",
+ "name": "down-arrow",
+ "textureKey": "sharedassets1.assets::653",
+ "textureFile": "Textures/down-arrow__653.png",
+ "rect": {
+  "x": 16.076120376586914,
+  "y": 12.076120376586914,
+  "width": 63.84776306152344,
+  "height": 84.84776306152344
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

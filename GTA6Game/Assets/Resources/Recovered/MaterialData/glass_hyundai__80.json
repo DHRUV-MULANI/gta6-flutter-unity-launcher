@@ -1,0 +1,225 @@
+{
+ "key": "sharedassets1.assets::80",
+ "name": "glass_hyundai",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    0.13149695098400116,
+    0.13149695098400116,
+    0.14150941371917725,
+    0.8392156958580017
+   ]
+  },
+  {
+   "name": "_ColorVar0",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorVar1",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DiffColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DiffColor1",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Rimlightcolor",
+   "value": [
+    0.0,
+    0.834482729434967,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    0.4264705777168274,
+    0.41851210594177246,
+    0.4013840854167938,
+    0.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_CubeReflectionMin",
+   "value": 0.15000000596046448
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 10.0
+  },
+  {
+   "name": "_FreezeAmount",
+   "value": 0.0
+  },
+  {
+   "name": "_FreezeDiffMin",
+   "value": 0.25
+  },
+  {
+   "name": "_Freeze_effect",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 2.0
+  },
+  {
+   "name": "_MulColorOn",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_Rimlightbias",
+   "value": 0.0
+  },
+  {
+   "name": "_Rimlightscale",
+   "value": 1.0
+  },
+  {
+   "name": "_Shininess",
+   "value": 0.03500000014901161
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 5.0
+  },
+  {
+   "name": "_StaticReflectionIntensity",
+   "value": 4.019999980926514
+  },
+  {
+   "name": "_UVOffsetX",
+   "value": 0.0
+  },
+  {
+   "name": "_UVOffsetY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 0.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_Cube",
+   "key": "sharedassets1.assets::2215",
+   "textureName": "Bridge cubemap",
+   "file": null,
+   "offset": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_FreezeTex",
+   "key": "sharedassets0.assets::7",
+   "textureName": "iceTex2",
+   "file": "Textures/iceTex2__7.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": 2010,
+ "keywords": []
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::369",
+ "name": "back_for_radio",
+ "textureKey": "sharedassets2.assets::122",
+ "textureFile": "Textures/back_for_radio__122.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 512.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

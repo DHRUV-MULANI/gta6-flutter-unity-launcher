@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets0.assets::104",
+ "name": "main_panel",
+ "textureKey": "sharedassets0.assets::11",
+ "textureFile": "Textures/main_panel__11.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 168.0,
+  "height": 168.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::3011",
+ "name": "pattern_white",
+ "textureKey": "sharedassets1.assets::933",
+ "textureFile": "Textures/pattern_white__933.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 512.0,
+  "height": 512.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

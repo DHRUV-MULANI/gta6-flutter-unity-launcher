@@ -1,0 +1,411 @@
+{
+ "key": "259651ed24932434d9c40e8897db7480::1",
+ "name": "iab_video_4x3",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_BaseColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    0.20000000298023224,
+    0.20000000298023224,
+    0.20000000298023224,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_AddPrecomputedVelocity",
+   "value": 0.0
+  },
+  {
+   "name": "_AlphaClip",
+   "value": 1.0
+  },
+  {
+   "name": "_AlphaToMask",
+   "value": 1.0
+  },
+  {
+   "name": "_Blend",
+   "value": 0.0
+  },
+  {
+   "name": "_BlendModePreserveSpecular",
+   "value": 1.0
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_ClearCoatMask",
+   "value": 0.0
+  },
+  {
+   "name": "_ClearCoatSmoothness",
+   "value": 0.0
+  },
+  {
+   "name": "_Cull",
+   "value": 2.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.8999999761581421
+  },
+  {
+   "name": "_DetailAlbedoMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_DstBlendAlpha",
+   "value": 0.0
+  },
+  {
+   "name": "_EnvironmentReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_QueueOffset",
+   "value": 0.0
+  },
+  {
+   "name": "_ReceiveShadows",
+   "value": 1.0
+  },
+  {
+   "name": "_Smoothness",
+   "value": 0.5
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlendAlpha",
+   "value": 1.0
+  },
+  {
+   "name": "_Surface",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_WorkflowMode",
+   "value": 1.0
+  },
+  {
+   "name": "_WriteMask",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_BaseMap",
+   "key": "4223f6b7abedc4b62870056a92f941a1::1",
+   "textureName": "video_4x3",
+   "file": "Textures/video_4x3__1.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_BumpMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_DetailAlbedoMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_DetailMask",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_DetailNormalMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_EmissionMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex",
+   "key": "4223f6b7abedc4b62870056a92f941a1::1",
+   "textureName": "video_4x3",
+   "file": "Textures/video_4x3__1.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MetallicGlossMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_OcclusionMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_ParallaxMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_SpecGlossMap",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "unity_Lightmaps",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "unity_LightmapsInd",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "unity_ShadowMasks",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": 2450,
+ "keywords": [
+  "_ALPHATEST_ON"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2575",
+ "name": "map_button_yellow",
+ "textureKey": "sharedassets1.assets::550",
+ "textureFile": "Textures/map_button_yellow__550.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 84.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 80.76922607421875
+}

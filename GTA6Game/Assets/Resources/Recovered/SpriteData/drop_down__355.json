@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::355",
+ "name": "drop_down",
+ "textureKey": "sharedassets2.assets::98",
+ "textureFile": "Textures/drop_down__98.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 32.0,
+  "height": 16.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

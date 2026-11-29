@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2387",
+ "name": "effect_on_icon",
+ "textureKey": "sharedassets1.assets::364",
+ "textureFile": "Textures/effect_on_icon__364.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 64.0,
+  "height": 64.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

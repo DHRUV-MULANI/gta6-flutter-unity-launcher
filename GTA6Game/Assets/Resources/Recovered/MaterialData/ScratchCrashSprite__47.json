@@ -1,0 +1,51 @@
+{
+ "key": "sharedassets2.assets::47",
+ "name": "ScratchCrashSprite",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.5735294222831726,
+    0.5735294222831726,
+    0.5735294222831726,
+    0.5098039507865906
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::147",
+   "textureName": "CFX3_T_RayStraight",
+   "file": "Textures/CFX3_T_RayStraight__147.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

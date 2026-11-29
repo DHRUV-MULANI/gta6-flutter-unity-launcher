@@ -1,0 +1,380 @@
+{
+ "key": "sharedassets2.assets::48",
+ "name": "Puddle_D",
+ "shader": "",
+ "colors": [
+  {
+   "name": "WaveSpeed",
+   "value": [
+    19.0,
+    9.0,
+    -16.0,
+    -7.0
+   ]
+  },
+  {
+   "name": "_Ambient",
+   "value": [
+    0.0,
+    0.0,
+    0.10000000149011612,
+    0.0
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    0.0,
+    0.8962264060974121,
+    0.07732800394296646,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorVar0",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ColorVar1",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_CubeColor",
+   "value": [
+    0.05366677790880203,
+    0.06049881502985954,
+    0.16981130838394165,
+    1.0
+   ]
+  },
+  {
+   "name": "_DepthColor",
+   "value": [
+    0.004449992906302214,
+    0.9433962106704712,
+    0.025040840730071068,
+    0.0
+   ]
+  },
+  {
+   "name": "_DiffColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DiffColor1",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_FoamColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Rimlightcolor",
+   "value": [
+    0.0,
+    0.834482729434967,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Speeds",
+   "value": [
+    0.10000000149011612,
+    0.699999988079071,
+    0.10000000149011612,
+    0.699999988079071
+   ]
+  },
+  {
+   "name": "_horizonColor",
+   "value": [
+    0.37308651208877563,
+    0.5968557000160217,
+    0.6037735939025879,
+    0.4470588266849518
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_Alpha",
+   "value": 0.5609999895095825
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_BumpStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_ContractionAmount",
+   "value": 5.0
+  },
+  {
+   "name": "_CubeReflectionMin",
+   "value": 0.05000000074505806
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_Depth",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DinamicShadowMin",
+   "value": 0.4000000059604645
+  },
+  {
+   "name": "_DirX",
+   "value": 0.0
+  },
+  {
+   "name": "_DirY",
+   "value": 0.0
+  },
+  {
+   "name": "_DirZ",
+   "value": 0.0
+  },
+  {
+   "name": "_Distortion",
+   "value": 50.0
+  },
+  {
+   "name": "_DistortionQuality",
+   "value": 0.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_EdgeFade",
+   "value": 1.0
+  },
+  {
+   "name": "_EnableFog",
+   "value": 0.0
+  },
+  {
+   "name": "_EnableLM",
+   "value": 0.0
+  },
+  {
+   "name": "_FOAM",
+   "value": 0.0
+  },
+  {
+   "name": "_FadeOutDistFar",
+   "value": 10000.0
+  },
+  {
+   "name": "_FadeOutDistNear",
+   "value": 10.0
+  },
+  {
+   "name": "_FoamSize",
+   "value": 0.5
+  },
+  {
+   "name": "_FreezeAmount",
+   "value": 0.0
+  },
+  {
+   "name": "_FreezeDiffMin",
+   "value": 0.25
+  },
+  {
+   "name": "_Freeze_effect",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.0
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_MulColorOn",
+   "value": 0.0
+  },
+  {
+   "name": "_Multiplier",
+   "value": 1.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_Progress",
+   "value": 0.0
+  },
+  {
+   "name": "_ReflectIntensity",
+   "value": 0.9819999933242798
+  },
+  {
+   "name": "_Reflection",
+   "value": 1.0
+  },
+  {
+   "name": "_ReflectionType",
+   "value": 0.0
+  },
+  {
+   "name": "_RimPower",
+   "value": 5.0
+  },
+  {
+   "name": "_Rimlightbias",
+   "value": 0.0
+  },
+  {
+   "name": "_Rimlightscale",
+   "value": 1.0
+  },
+  {
+   "name": "_Smoothness",
+   "value": 0.5
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_Speed",
+   "value": 0.0
+  },
+  {
+   "name": "_SpeedX",
+   "value": 0.05000000074505806
+  },
+  {
+   "name": "_SpeedY",
+   "value": 0.05000000074505806
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_StaticReflectionIntensity",
+   "value": 1.0
+  },
+  {
+   "name": "_UVOffsetX",
+   "value": 0.0
+  },
+  {
+   "name": "_UVOffsetY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_WaveScale",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::145",
+   "textureName": "Pubble",
+   "file": "Textures/Pubble__145.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

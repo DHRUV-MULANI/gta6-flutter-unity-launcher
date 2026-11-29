@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::405",
+ "name": "AIR",
+ "textureKey": "sharedassets1.assets::559",
+ "textureFile": "Textures/blobshadow__559.png",
+ "rect": {
+  "x": 4.0,
+  "y": 296.0,
+  "width": 100.0,
+  "height": 116.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

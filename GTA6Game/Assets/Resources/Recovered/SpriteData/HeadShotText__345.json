@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::345",
+ "name": "HeadShotText",
+ "textureKey": "sharedassets2.assets::81",
+ "textureFile": "Textures/HeadShotText__81.png",
+ "rect": {
+  "x": 0.0,
+  "y": 70.07611846923828,
+  "width": 199.9238739013672,
+  "height": 60.887596130371094
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

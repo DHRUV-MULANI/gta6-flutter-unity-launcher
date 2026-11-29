@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2461",
+ "name": "sector_color",
+ "textureKey": null,
+ "textureFile": null,
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 118.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 42.105262756347656
+}

@@ -1,0 +1,55 @@
+{
+ "key": "sharedassets1.assets::2",
+ "name": "Default-Particle",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_SpecColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  },
+  {
+   "name": "_Shininess",
+   "value": 0.078125
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::278",
+   "textureName": "Default-Particle",
+   "file": "Textures/Default-Particle__278.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

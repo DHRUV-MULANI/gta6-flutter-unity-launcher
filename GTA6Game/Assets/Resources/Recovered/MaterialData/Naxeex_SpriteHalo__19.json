@@ -1,0 +1,127 @@
+{
+ "key": "sharedassets8.assets::19",
+ "name": "Naxeex_SpriteHalo",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_BaseColor",
+   "value": [
+    0.0,
+    0.834482729434967,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_CoreColor",
+   "value": [
+    0.0,
+    0.834482729434967,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Flip",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_OuterColor",
+   "value": [
+    0.0,
+    0.834482729434967,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_RendererColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "PixelSnap",
+   "value": 0.0
+  },
+  {
+   "name": "_Brightness",
+   "value": 1.0
+  },
+  {
+   "name": "_EnableExternalAlpha",
+   "value": 0.0
+  },
+  {
+   "name": "_FlameFlicker",
+   "value": 1.0
+  },
+  {
+   "name": "_NoiseScale",
+   "value": 1.0
+  },
+  {
+   "name": "_ScaleX",
+   "value": 0.4000000059604645
+  },
+  {
+   "name": "_ScaleY",
+   "value": 0.4000000059604645
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_AlphaTex",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": 2999,
+ "keywords": []
+}

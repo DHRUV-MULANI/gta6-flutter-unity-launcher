@@ -1,0 +1,46 @@
+{
+ "key": "sharedassets1.assets::113",
+ "name": "FX_Realistic_ExplosonTypeN2",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmisColor",
+   "value": [
+    0.20000000298023224,
+    0.20000000298023224,
+    0.20000000298023224,
+    0.0
+   ]
+  }
+ ],
+ "floats": [],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::603",
+   "textureName": "FX_Realistic_ExplosonTypeN2",
+   "file": "Textures/FX_Realistic_ExplosonTypeN2__603.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

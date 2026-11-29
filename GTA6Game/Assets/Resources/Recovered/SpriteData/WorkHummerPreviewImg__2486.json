@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2486",
+ "name": "WorkHummerPreviewImg",
+ "textureKey": "sharedassets1.assets::455",
+ "textureFile": "Textures/WorkHummerPreviewImg__455.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 50.0
+}

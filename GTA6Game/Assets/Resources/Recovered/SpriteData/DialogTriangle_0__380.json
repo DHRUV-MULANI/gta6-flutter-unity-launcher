@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::380",
+ "name": "DialogTriangle_0",
+ "textureKey": "sharedassets2.assets::138",
+ "textureFile": "Textures/dialog_triangle__138.png",
+ "rect": {
+  "x": 8.0,
+  "y": 20.0,
+  "width": 116.0,
+  "height": 101.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

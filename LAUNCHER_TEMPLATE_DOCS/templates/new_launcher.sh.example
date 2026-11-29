@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+# Skeleton only. Copy to launcher_template/scripts/new_launcher.sh and adapt.
+set -euo pipefail
+
+CONFIG="${1:-config.env}"
+[ -f "$CONFIG" ] || { echo "Missing $CONFIG"; exit 1; }
+# shellcheck disable=SC1090
+source "$CONFIG"
+
+NAME="${PACKAGE_ID//./_}"
+OUT="launcher_${NAME}"
+TEMPLATE_REPO="${TEMPLATE_REPO:-git@github.com:YOUR_ORG/launcher_template.git}"
+
+echo "Creating $OUT from $TEMPLATE_REPO"
+git clone "$TEMPLATE_REPO" "$OUT"
+cd "$OUT"
+
+python3 - <<PY
+from pathlib import Path
+repl = {
+    "__APP_NAME__": "$APP_NAME",
+    "__PACKAGE_ID__": "$PACKAGE_ID",
+    "__KOTLIN_PACKAGE__": "$PACKAGE_ID",
+    "__CHANNEL_NAME__": "$PACKAGE_ID/platform",
+    "__FIREBASE_PROJECT__": "$FIREBASE_PROJECT",
+    "__FIREBASE_DATABASE_ID__": "$FIREBASE_DATABASE_ID",
+    "__ADMOB_APP_ID__": "$ADMOB_APP_ID",
+    "__AD_UNIT_BANNER__": "$AD_UNIT_BANNER",
+    "__AD_UNIT_INTERSTITIAL__": "$AD_UNIT_INTERSTITIAL",
+    "__AD_UNIT_REWARDED__": "$AD_UNIT_REWARDED",
+    "__AD_UNIT_APP_OPEN__": "$AD_UNIT_APP_OPEN",
+    "__AD_UNIT_NATIVE__": "$AD_UNIT_NATIVE",
+    "__KEY_ID__": "$ENC_KEY_ID",
+    "__PASSPHRASE__": "$ENC_PASSPHRASE",
+    "__SALT__": "$ENC_SALT",
+    "__ITERATIONS__": "$ENC_ITERATIONS",
+}
+skip = {".git", "build", ".dart_tool"}
+for path in Path("app").rglob("*"):
+    if not path.is_file() or any(part in skip for part in path.parts):
+        continue
+    try:
+        text = path.read_text(encoding="utf-8")
+    except (UnicodeDecodeError, OSError):
+        continue
+    new = text
+    for key, value in repl.items():
+        new = new.replace(key, value)
+    if new != text:
+        path.write_text(new, encoding="utf-8")
+
+# Rename Kotlin package directories from the template namespace.
+src = Path("app/android/app/src/main/kotlin")
+for old in sorted(src.glob("app/herohondas/baby/video_downloader"), reverse=True):
+    target = src / Path("$PACKAGE_ID".replace(".", "/"))
+    target.mkdir(parents=True, exist_ok=True)
+    for child in old.iterdir():
+        child.rename(target / child.name)
+    old.rmdir()
+PY
+
+# Generate Firebase wiring for the new Android package.
+cd app
+flutterfire configure \
+  --project "$FIREBASE_PROJECT" \
+  --android-package-name "$PACKAGE_ID" \
+  --platforms android
+
+flutter pub get
+flutter analyze
+
+# Seed Firestore and deploy rules after checking the generated config.
+python3 tool/seed_firestore.py --project "$FIREBASE_PROJECT"
+firebase deploy --only firestore:rules --project "$FIREBASE_PROJECT"
+
+echo "Done. Next: read docs/06-VERIFICATION-CHECKLIST.md and test on a device."

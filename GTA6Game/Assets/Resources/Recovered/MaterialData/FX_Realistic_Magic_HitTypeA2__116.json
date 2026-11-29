@@ -1,0 +1,144 @@
+{
+ "key": "sharedassets1.assets::116",
+ "name": "FX_Realistic_Magic_HitTypeA2",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_CutRotation",
+   "value": 0.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_EmissionGain",
+   "value": 0.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  },
+  {
+   "name": "_MainRotation",
+   "value": 0.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_UVCutScrollX",
+   "value": 0.0
+  },
+  {
+   "name": "_UVCutScrollY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVMirrorX",
+   "value": 0.0
+  },
+  {
+   "name": "_UVMirrorY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVScrollX",
+   "value": 0.0
+  },
+  {
+   "name": "_UVScrollY",
+   "value": 0.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::867",
+   "textureName": "FX_Realistic_Magic_HitTypeA",
+   "file": "Textures/FX_Realistic_Magic_HitTypeA__867.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

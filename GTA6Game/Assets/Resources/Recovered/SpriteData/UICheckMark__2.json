@@ -1,0 +1,17 @@
+{
+ "key": "b346b2a2df1d290438be3287b6419408::2",
+ "name": "UICheckMark",
+ "textureKey": "b346b2a2df1d290438be3287b6419408::1",
+ "textureFile": "Textures/UICheckMark__1.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 11.0,
+  "height": 11.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

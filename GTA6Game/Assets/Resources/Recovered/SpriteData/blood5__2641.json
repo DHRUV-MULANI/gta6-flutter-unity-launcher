@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2641",
+ "name": "blood5",
+ "textureKey": null,
+ "textureFile": null,
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 50.0
+}

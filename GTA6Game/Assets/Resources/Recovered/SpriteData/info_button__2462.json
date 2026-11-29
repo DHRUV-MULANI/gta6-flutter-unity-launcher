@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2462",
+ "name": "info_button",
+ "textureKey": "sharedassets1.assets::432",
+ "textureFile": "Textures/info_button__432.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 64.0,
+  "height": 64.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

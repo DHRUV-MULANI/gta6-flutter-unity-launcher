@@ -1,0 +1,17 @@
+{
+ "key": "0e5f56414d5c14e669bbafd38a45ad7a::11",
+ "name": "GooTest_2",
+ "textureKey": "0e5f56414d5c14e669bbafd38a45ad7a::1",
+ "textureFile": "Textures/GooglePlayWordmark__1.png",
+ "rect": {
+  "x": 140.0,
+  "y": 18.0,
+  "width": 33.0,
+  "height": 34.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

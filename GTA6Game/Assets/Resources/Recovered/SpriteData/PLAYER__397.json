@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::397",
+ "name": "PLAYER",
+ "textureKey": "sharedassets1.assets::559",
+ "textureFile": "Textures/blobshadow__559.png",
+ "rect": {
+  "x": 109.0,
+  "y": 446.0,
+  "width": 55.0,
+  "height": 54.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

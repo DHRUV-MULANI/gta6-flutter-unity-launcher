@@ -1,0 +1,20 @@
+{
+ "key": "sharedassets8.assets::25",
+ "name": "Stars",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [],
+ "texEnvs": [],
+ "renderQueue": -1,
+ "keywords": []
+}

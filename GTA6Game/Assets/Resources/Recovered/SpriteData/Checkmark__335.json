@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::335",
+ "name": "Checkmark",
+ "textureKey": "sharedassets2.assets::64",
+ "textureFile": "Textures/Checkmark__64.png",
+ "rect": {
+  "x": 19.076120376586914,
+  "y": 20.076120376586914,
+  "width": 26.861764907836914,
+  "height": 22.847759246826172
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 200.0
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::395",
+ "name": "add_offer_old_price",
+ "textureKey": "sharedassets2.assets::167",
+ "textureFile": "Textures/add_offer_old_price__167.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 360.0,
+  "height": 120.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

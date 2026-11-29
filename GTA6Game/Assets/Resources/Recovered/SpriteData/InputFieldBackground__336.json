@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::336",
+ "name": "InputFieldBackground",
+ "textureKey": "sharedassets2.assets::65",
+ "textureFile": "Textures/InputFieldBackground__65.png",
+ "rect": {
+  "x": 0.02675098180770874,
+  "y": 0.051316678524017334,
+  "width": 31.94649887084961,
+  "height": 31.89736557006836
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 200.0
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::337",
+ "name": "select_panel",
+ "textureKey": "sharedassets2.assets::68",
+ "textureFile": "Textures/select_panel__68.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 180.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

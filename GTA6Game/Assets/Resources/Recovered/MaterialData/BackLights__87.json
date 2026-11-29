@@ -1,0 +1,54 @@
+{
+ "key": "sharedassets1.assets::87",
+ "name": "BackLights",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_ContractionAmount",
+   "value": 5.0
+  },
+  {
+   "name": "_FadeOutDistFar",
+   "value": 200.0
+  },
+  {
+   "name": "_FadeOutDistNear",
+   "value": 0.5
+  },
+  {
+   "name": "_Multiplier",
+   "value": 0.800000011920929
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::936",
+   "textureName": "magic_05",
+   "file": "Textures/magic_05__936.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

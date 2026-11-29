@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2945",
+ "name": "tank_grey",
+ "textureKey": "sharedassets1.assets::864",
+ "textureFile": "Textures/tank_grey__864.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 129.0,
+  "height": 62.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

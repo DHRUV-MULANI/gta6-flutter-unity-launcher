@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2361",
+ "name": "lvl_up_iconGameplayBlick",
+ "textureKey": null,
+ "textureFile": null,
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 85.33333587646484
+}

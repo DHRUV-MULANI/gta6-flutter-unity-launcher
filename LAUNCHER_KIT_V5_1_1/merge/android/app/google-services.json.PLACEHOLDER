@@ -1,0 +1,5 @@
+{
+  "//": "Download from Firebase console for the NEW package ID",
+  "project_info": { "project_number": "__FIREBASE_PROJECT_NUMBER__", "project_id": "__FIREBASE_PROJECT__" },
+  "client": [{ "client_info": { "android_client_info": { "package_name": "__PACKAGE_ID__" } } }]
+}

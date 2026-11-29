@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::3016",
+ "name": "Pants_4PreviewImg",
+ "textureKey": "sharedassets1.assets::939",
+ "textureFile": "Textures/Pants_4PreviewImg__939.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 256.0,
+  "height": 256.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

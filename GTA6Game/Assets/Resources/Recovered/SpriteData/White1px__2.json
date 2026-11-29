@@ -1,0 +1,17 @@
+{
+ "key": "127279d577f25ac4ea17dae3782e5074::2",
+ "name": "White1px",
+ "textureKey": "127279d577f25ac4ea17dae3782e5074::1",
+ "textureFile": "Textures/White1px__1.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 1.0,
+  "height": 1.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "game_package": "com.gta6.ready.now",
+  "landscape_required": true,
+  "show_settings_group": false,
+  "show_playstore_group": false,
+  "active_theme": "neon_nights",
+  "drawer_columns": 4,
+  "themes": [
+    {
+      "id": "neon_nights",
+      "label": "Neon Nights",
+      "primary": "6D5EF7",
+      "secondary": "00C2A8",
+      "surface": "12102A",
+      "card": "2A2258",
+      "card_soft": "332A66",
+      "background": "100E24"
+    },
+    {
+      "id": "midnight_gold",
+      "label": "Midnight Gold",
+      "primary": "F5B942",
+      "secondary": "FF7A59",
+      "surface": "17130B",
+      "card": "352B16",
+      "card_soft": "4A3A1D",
+      "background": "0F0D08"
+    },
+    {
+      "id": "crimson_heat",
+      "label": "Crimson Heat",
+      "primary": "FF4D6D",
+      "secondary": "FFD166",
+      "surface": "1A0D12",
+      "card": "3A1622",
+      "card_soft": "522030",
+      "background": "12080C"
+    }
+  ],
+  "groups": [
+    {
+      "id": "play",
+      "label": "Play",
+      "icon": "play",
+      "boxes": [
+        {"id": "continue", "label": "Continue", "subtitle": "Resume last save", "action": "launch_game", "extra": {"mode": "continue"}},
+        {"id": "new_game", "label": "New Game", "subtitle": "Start from the beginning", "action": "launch_game", "extra": {"mode": "new"}},
+        {"id": "free_roam", "label": "Free Roam", "subtitle": "No missions", "action": "launch_game", "extra": {"mode": "free_roam"}}
+      ]
+    },
+    {
+      "id": "ads",
+      "label": "Ads Lab",
+      "icon": "ads",
+      "boxes": [
+        {"id": "test_all", "label": "Test All Formats", "subtitle": "One tap per format", "action": "open_ads_lab"},
+        {"id": "app_open", "label": "App Open", "subtitle": "Test ID", "action": "trigger_ad", "extra": {"format": "app_open"}},
+        {"id": "interstitial", "label": "Interstitial", "subtitle": "Test ID", "action": "trigger_ad", "extra": {"format": "interstitial"}},
+        {"id": "rewarded", "label": "Rewarded", "subtitle": "Test ID", "action": "trigger_ad", "extra": {"format": "rewarded"}},
+        {"id": "rewarded_interstitial", "label": "Rewarded Interstitial", "subtitle": "Test ID", "action": "trigger_ad", "extra": {"format": "rewarded_interstitial"}},
+        {"id": "banner", "label": "Banner", "subtitle": "Test ID", "action": "trigger_ad", "extra": {"format": "banner"}},
+        {"id": "native", "label": "Native", "subtitle": "Test ID", "action": "trigger_ad", "extra": {"format": "native"}}
+      ]
+    },
+    {
+      "id": "missions",
+      "label": "Missions",
+      "icon": "quest",
+      "boxes": [
+        {"id": "m1", "label": "First Blood", "subtitle": "Mission 01", "action": "launch_game", "extra": {"mission": "first_blood"}},
+        {"id": "m2", "label": "Wheel Deal", "subtitle": "Mission 02", "action": "launch_game", "extra": {"mission": "wheel_deal"}},
+        {"id": "m3", "label": "Most Wanted", "subtitle": "Mission 03", "action": "launch_game", "extra": {"mission": "most_wanted"}},
+        {"id": "arena", "label": "Arena Waves", "subtitle": "Endless", "action": "launch_game", "extra": {"mission": "arena"}}
+      ]
+    },
+    {
+      "id": "saves",
+      "label": "Saves",
+      "icon": "save",
+      "boxes": [
+        {"id": "slot_1", "label": "Slot 1", "subtitle": "Local save", "action": "launch_game", "extra": {"save_slot": 1}},
+        {"id": "slot_2", "label": "Slot 2", "subtitle": "Local save", "action": "launch_game", "extra": {"save_slot": 2}},
+        {"id": "slot_3", "label": "Slot 3", "subtitle": "Local save", "action": "launch_game", "extra": {"save_slot": 3}}
+      ]
+    },
+    {
+      "id": "themes",
+      "label": "Themes",
+      "icon": "theme",
+      "boxes": [
+        {"id": "theme_neon", "label": "Neon Nights", "subtitle": "Purple + teal", "action": "set_theme", "extra": {"theme": "neon_nights"}},
+        {"id": "theme_gold", "label": "Midnight Gold", "subtitle": "Gold + amber", "action": "set_theme", "extra": {"theme": "midnight_gold"}},
+        {"id": "theme_crimson", "label": "Crimson Heat", "subtitle": "Red + gold", "action": "set_theme", "extra": {"theme": "crimson_heat"}}
+      ]
+    }
+  ]
+}

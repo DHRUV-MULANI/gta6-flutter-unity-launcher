@@ -1,0 +1,25 @@
+{
+ "key": "sharedassets1.assets::1397",
+ "name": "Dance_2",
+ "legacy": false,
+ "sampleRate": 30.0,
+ "bounds": {
+  "center": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extent": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "positionCurves": 0,
+ "rotationCurves": 0,
+ "scaleCurves": 0,
+ "floatCurves": 0,
+ "eulerCurves": 0,
+ "events": 0,
+ "muscleClipSize": 31556
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::402",
+ "name": "airEffect2_3",
+ "textureKey": "sharedassets2.assets::166",
+ "textureFile": "Textures/airEffect2__166.png",
+ "rect": {
+  "x": 384.0,
+  "y": 128.0,
+  "width": 124.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

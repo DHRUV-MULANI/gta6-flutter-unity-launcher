@@ -1,0 +1,62 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // The ad-farm app has no Firebase Auth. Configuration is public-read and
+    // write-protected. Editing happens from the Firebase console or with an
+    // owner token through tool/seed_firestore.py.
+    //
+    // adfarm_override/     plaintext console-editable config (read first)
+    // adfarm_resume_override/ v5.0.2 resume-chain override (read independently)
+    // adfarm_config/       live encrypted config + plaintext fallback
+    // adfarm_manifest/     plaintext catalog naming every document
+    // adfarm_examples/     copy-paste pool and chain examples
+    // ad_config/           v1 document + v2 compatibility mirror
+    match /adfarm_override/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /adfarm_resume_override/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    // adfarm_ads_override/ v5.1.0 all-trigger full-screen ad controls
+    match /adfarm_ads_override/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    // adfarm_onboarding_ads/ v5.1.1 first-run overview ad controls
+    match /adfarm_onboarding_ads/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /adfarm_config/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /adfarm_manifest/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /adfarm_examples/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /ad_config/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Private product analytics. The app may append events; only the Firebase
+    // console owner can read them. No Google Analytics / third party involved.
+    match /app_events/{eventId} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+
+    // Everything else stays closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

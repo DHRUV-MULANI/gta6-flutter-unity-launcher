@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2483",
+ "name": "half_round_color",
+ "textureKey": null,
+ "textureFile": null,
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 99.00000762939453
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 57.22543716430664
+}

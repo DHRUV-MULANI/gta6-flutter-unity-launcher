@@ -1,0 +1,211 @@
+{
+ "key": "sharedassets1.assets::48",
+ "name": "Roads",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ShadowColor",
+   "value": [
+    0.3803921937942505,
+    0.4431372880935669,
+    0.5725489854812622,
+    1.0
+   ]
+  },
+  {
+   "name": "_WetUVScale",
+   "value": [
+    0.029999999329447746,
+    0.029999999329447746,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Cull",
+   "value": 2.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DinamicShadowMin",
+   "value": 0.4000000059604645
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_EnableE",
+   "value": 0.0
+  },
+  {
+   "name": "_EnableLM",
+   "value": 1.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_ReflectIntensity",
+   "value": 1.0
+  },
+  {
+   "name": "_ShadowIntensity",
+   "value": 0.5
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_WetUVScale",
+   "value": 0.029999999329447746
+  },
+  {
+   "name": "_Wettability",
+   "value": 1.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_Cube",
+   "key": "sharedassets0.assets::15",
+   "textureName": "Water_Cubemap",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_LM",
+   "key": "sharedassets1.assets::365",
+   "textureName": "Terrain_Lightmap",
+   "file": "Textures/Terrain_Lightmap__365.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex",
+   "key": "sharedassets1.assets::857",
+   "textureName": "Roads",
+   "file": "Textures/Roads__857.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_Reflect",
+   "key": "sharedassets1.assets::369",
+   "textureName": "wet_layers",
+   "file": "Textures/wet_layers__369.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": 2015,
+ "keywords": [
+  "ENABLE_LM"
+ ]
+}

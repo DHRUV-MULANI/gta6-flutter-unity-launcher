@@ -1,0 +1,17 @@
+{
+ "key": "134c27604f4806643999039670f88346::4",
+ "name": "GooglePay_0",
+ "textureKey": "134c27604f4806643999039670f88346::1",
+ "textureFile": "Textures/GooglePay__1.png",
+ "rect": {
+  "x": 0.0,
+  "y": 28.0,
+  "width": 142.0,
+  "height": 144.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2584",
+ "name": "DEBUG",
+ "textureKey": "sharedassets1.assets::559",
+ "textureFile": "Textures/blobshadow__559.png",
+ "rect": {
+  "x": 4.0,
+  "y": 424.0,
+  "width": 76.0,
+  "height": 76.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

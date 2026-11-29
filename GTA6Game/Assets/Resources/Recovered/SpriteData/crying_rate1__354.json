@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::354",
+ "name": "crying_rate1",
+ "textureKey": "sharedassets2.assets::97",
+ "textureFile": "Textures/crying_rate1__97.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 25.0
+}

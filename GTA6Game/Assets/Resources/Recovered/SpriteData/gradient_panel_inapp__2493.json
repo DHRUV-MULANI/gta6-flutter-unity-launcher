@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2493",
+ "name": "gradient_panel_inapp",
+ "textureKey": "sharedassets1.assets::460",
+ "textureFile": "Textures/gradient_panel_inapp__460.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 168.0,
+  "height": 168.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

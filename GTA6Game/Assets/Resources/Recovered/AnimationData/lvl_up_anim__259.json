@@ -1,0 +1,25 @@
+{
+ "key": "sharedassets2.assets::259",
+ "name": "lvl_up_anim",
+ "legacy": true,
+ "sampleRate": 15.0,
+ "bounds": {
+  "center": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extent": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "positionCurves": 0,
+ "rotationCurves": 0,
+ "scaleCurves": 0,
+ "floatCurves": 10,
+ "eulerCurves": 0,
+ "events": 0,
+ "muscleClipSize": 0
+}

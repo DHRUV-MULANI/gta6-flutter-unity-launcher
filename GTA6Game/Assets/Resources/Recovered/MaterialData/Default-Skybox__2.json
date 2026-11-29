@@ -1,0 +1,52 @@
+{
+ "key": "sharedassets3.assets::2",
+ "name": "Default-Skybox",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_GroundColor",
+   "value": [
+    0.36899998784065247,
+    0.3490000069141388,
+    0.3409999907016754,
+    1.0
+   ]
+  },
+  {
+   "name": "_SkyTint",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_AtmosphereThickness",
+   "value": 1.0
+  },
+  {
+   "name": "_Exposure",
+   "value": 1.2999999523162842
+  },
+  {
+   "name": "_SunDisk",
+   "value": 1.0
+  },
+  {
+   "name": "_SunSize",
+   "value": 0.03999999910593033
+  },
+  {
+   "name": "_SunSizeConvergence",
+   "value": 5.0
+  }
+ ],
+ "texEnvs": [],
+ "renderQueue": -1,
+ "keywords": [
+  "_SUNDISK_SIMPLE"
+ ]
+}

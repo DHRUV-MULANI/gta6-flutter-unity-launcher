@@ -1,0 +1,17 @@
+{
+ "key": "ce4e6db66902e604f950e816a61def86::2",
+ "name": "CodaWhite_0",
+ "textureKey": "ce4e6db66902e604f950e816a61def86::1",
+ "textureFile": "Textures/CodaWhite__1.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 38.0,
+  "height": 40.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2477",
+ "name": "apple",
+ "textureKey": "sharedassets1.assets::448",
+ "textureFile": "Textures/apple__448.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 46.04316711425781
+}

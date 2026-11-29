@@ -1,0 +1,17 @@
+{
+ "key": "6fa6673c15e05410da95cebffbeba0a5::4",
+ "name": "AppleInAppPurchase1ln_7",
+ "textureKey": "6fa6673c15e05410da95cebffbeba0a5::1",
+ "textureFile": "Textures/AppleInAppPurchase1ln__1.png",
+ "rect": {
+  "x": 183.0,
+  "y": 7.0,
+  "width": 27.0,
+  "height": 36.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

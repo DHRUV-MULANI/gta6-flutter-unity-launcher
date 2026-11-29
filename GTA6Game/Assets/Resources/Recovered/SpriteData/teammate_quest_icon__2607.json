@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2607",
+ "name": "teammate_quest_icon",
+ "textureKey": "sharedassets1.assets::578",
+ "textureFile": "Textures/teammate_quest_icon__578.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

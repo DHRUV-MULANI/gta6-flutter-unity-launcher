@@ -1,0 +1,42 @@
+{
+ "key": "sharedassets8.assets::23",
+ "name": "Rain_Texture",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_TintColor",
+   "value": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets8.assets::36",
+   "textureName": "Rain_Texture",
+   "file": "Textures/Rain_Texture__36.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::353",
+ "name": "ads_video",
+ "textureKey": "sharedassets2.assets::96",
+ "textureFile": "Textures/ads_video__96.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::351",
+ "name": "wave",
+ "textureKey": "sharedassets2.assets::93",
+ "textureFile": "Textures/wave__93.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 64.0,
+  "height": 64.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

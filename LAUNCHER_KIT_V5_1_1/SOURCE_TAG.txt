@@ -1,0 +1,5 @@
+Source: AD_FARM_V5 v5.1.1+18
+Commit: 2368e9a5924051ac86815f12acba7e24e2f75f64
+Branch: final-dynamic-v4
+Remote tag note: refs/tags/v5.1.1-adfarm points to a06749f0; use the commit above as source of truth.
+Git remote: https://github.com/DHRUV-MULANI/the_destiniy_adfarm

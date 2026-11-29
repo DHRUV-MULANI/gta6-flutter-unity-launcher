@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets0.assets::153",
+ "name": "gem_sliced",
+ "textureKey": null,
+ "textureFile": null,
+ "rect": {
+  "x": 4.0,
+  "y": 0.0,
+  "width": 123.0,
+  "height": 125.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

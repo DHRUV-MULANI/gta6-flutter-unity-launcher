@@ -1,0 +1,66 @@
+{
+ "key": "sharedassets1.assets::264",
+ "name": "UI_Wave",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_ColorMask",
+   "value": 15.0
+  },
+  {
+   "name": "_Stencil",
+   "value": 0.0
+  },
+  {
+   "name": "_StencilComp",
+   "value": 8.0
+  },
+  {
+   "name": "_StencilOp",
+   "value": 0.0
+  },
+  {
+   "name": "_StencilReadMask",
+   "value": 255.0
+  },
+  {
+   "name": "_StencilWriteMask",
+   "value": 255.0
+  },
+  {
+   "name": "_UseUIAlphaClip",
+   "value": 0.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": null,
+   "textureName": "",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

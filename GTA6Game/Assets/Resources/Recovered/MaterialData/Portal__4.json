@@ -1,0 +1,150 @@
+{
+ "key": "sharedassets4.assets::4",
+ "name": "Portal",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Speeds",
+   "value": [
+    -0.17000000178813934,
+    -0.550000011920929,
+    0.8199999928474426,
+    3.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    0.37246349453926086,
+    0.5849056243896484,
+    0.5849056243896484,
+    0.929411768913269
+   ]
+  },
+  {
+   "name": "_TintColor1",
+   "value": [
+    0.015619443729519844,
+    0.05131707713007927,
+    0.08490568399429321,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpAmt",
+   "value": 1.0
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_ColorStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DinamicShadowMin",
+   "value": 0.4000000059604645
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_EnableE",
+   "value": 0.0
+  },
+  {
+   "name": "_EnableLM",
+   "value": 0.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_InvFade",
+   "value": 0.33000001311302185
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_ReflectIntensity",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets4.assets::6",
+   "textureName": "caustic_vegas arena",
+   "file": "Textures/caustic_vegas_arena__6.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    2.0,
+    4.400000095367432,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

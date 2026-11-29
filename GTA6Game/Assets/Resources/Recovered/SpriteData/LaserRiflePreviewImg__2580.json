@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2580",
+ "name": "LaserRiflePreviewImg",
+ "textureKey": "sharedassets1.assets::555",
+ "textureFile": "Textures/LaserRiflePreviewImg__555.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 50.0
+}

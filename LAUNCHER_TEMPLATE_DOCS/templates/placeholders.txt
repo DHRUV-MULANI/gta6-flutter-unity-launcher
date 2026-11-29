@@ -1,0 +1,59 @@
+PLACEHOLDERS TO REPLACE IN A DERIVED LAUNCHER APP
+=================================================
+
+Identity
+--------
+__APP_NAME__             Human-readable app name.
+__PACKAGE_ID__           Android applicationId / namespace, e.g. com.example.mylauncher.
+__APP_LABEL_LOCKED__     Label while HOME role is not held, e.g. "Video Downloader".
+__APP_LABEL_UNLOCKED__   Label once HOME role is held, e.g. "System Settings".
+
+Android
+-------
+__KOTLIN_PACKAGE__       Kotlin package path, derived from __PACKAGE_ID__.
+__CHANNEL_NAME__         Method channel, e.g. com.example.mylauncher/platform.
+__ALIAS_DOWNLOADER__     Locked-state activity alias class name.
+__ALIAS_SETTINGS__       Unlocked-state activity alias class name.
+__OWN_PACKAGE__          MainActivity.OWN_PACKAGE value.
+
+Firebase / ads
+--------------
+__FIREBASE_PROJECT__     Firebase project id.
+__FIREBASE_DATABASE_ID__ Firestore database id, normally "default".
+__ADMOB_APP_ID__         Your AdMob app id.
+__AD_UNIT_BANNER__
+__AD_UNIT_INTERSTITIAL__
+__AD_UNIT_REWARDED__
+__AD_UNIT_APP_OPEN__
+__AD_UNIT_NATIVE__
+
+Encryption
+----------
+__KEY_ID__               Key id recorded in the envelope and manifest docs.
+__PASSPHRASE__           Unique passphrase for this derived app.
+__SALT__                 Unique salt for this derived app.
+__ITERATIONS__           PBKDF2 rounds; keep Dart and Python in sync.
+
+Files that must be checked
+--------------------------
+lib/platform/app_platform.dart
+lib/platform/home_role_gate.dart
+lib/config/ad_crypto.dart
+lib/config/remote_app_config.dart
+tool/seed_firestore.py
+android/app/build.gradle.kts
+android/app/src/main/AndroidManifest.xml
+android/app/src/main/kotlin/**/*.kt
+android/app/google-services.json
+lib/firebase_options.dart
+firestore/ad_config_v2.json
+firestore.rules
+README.md / INDEX.md / release notes
+
+Never leave these unchanged from AD_FARM_V4
+-------------------------------------------
+app.herohondas.baby.video.downloader.com
+app.herohondas.baby/platform
+adfarm-v2-key-1
+Google demo ad unit IDs
+vd-launcher-2026-11-13

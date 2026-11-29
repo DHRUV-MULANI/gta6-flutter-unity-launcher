@@ -1,0 +1,46 @@
+{
+ "key": "sharedassets2.assets::56",
+ "name": "Naxeex_Water_UnderWaterPlane",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    0.0,
+    0.3696933686733246,
+    0.5377358198165894,
+    0.7921568751335144
+   ]
+  },
+  {
+   "name": "_Plane",
+   "value": [
+    0.0,
+    1.0,
+    0.0,
+    -3.2699999809265137
+   ]
+  }
+ ],
+ "floats": [],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::162",
+   "textureName": "UnderwaterEffect",
+   "file": "Textures/UnderwaterEffect__162.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    10.0,
+    10.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": 3100,
+ "keywords": []
+}

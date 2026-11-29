@@ -1,0 +1,17 @@
+{
+ "key": "fed1ba06f53f4dab991477d48e1d670a::2",
+ "name": "Webshop",
+ "textureKey": "fed1ba06f53f4dab991477d48e1d670a::1",
+ "textureFile": "Textures/Webshop__1.png",
+ "rect": {
+  "x": 1.036285161972046,
+  "y": 3.076120376586914,
+  "width": 37.92742919921875,
+  "height": 33.847755432128906
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

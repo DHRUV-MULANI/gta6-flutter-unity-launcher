@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::387",
+ "name": "button_arrow",
+ "textureKey": "sharedassets2.assets::154",
+ "textureFile": "Textures/button_arrow__154.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 64.0,
+  "height": 64.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

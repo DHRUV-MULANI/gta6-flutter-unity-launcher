@@ -1,0 +1,37 @@
+{
+ "key": "74a5091d8707f334b9a5c31ef71a64ba::1",
+ "name": "Font Material",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "floats": [],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "74a5091d8707f334b9a5c31ef71a64ba::2",
+   "textureName": "Font Texture",
+   "file": null,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

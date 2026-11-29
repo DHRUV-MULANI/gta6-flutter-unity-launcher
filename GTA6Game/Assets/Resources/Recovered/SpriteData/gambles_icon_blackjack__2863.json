@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2863",
+ "name": "gambles_icon_blackjack",
+ "textureKey": "sharedassets1.assets::796",
+ "textureFile": "Textures/gambles_icon_blackjack__796.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 128.0,
+  "height": 128.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

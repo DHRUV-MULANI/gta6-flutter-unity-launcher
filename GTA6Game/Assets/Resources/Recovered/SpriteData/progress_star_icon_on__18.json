@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets0.assets::18",
+ "name": "progress_star_icon_on",
+ "textureKey": null,
+ "textureFile": null,
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 32.0,
+  "height": 32.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

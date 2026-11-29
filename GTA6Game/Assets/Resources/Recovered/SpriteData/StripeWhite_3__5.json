@@ -1,0 +1,17 @@
+{
+ "key": "d286fcb5d11c86e4aac2e79e50f86b90::5",
+ "name": "StripeWhite_3",
+ "textureKey": "d286fcb5d11c86e4aac2e79e50f86b90::1",
+ "textureFile": "Textures/StripeWhite__1.png",
+ "rect": {
+  "x": 43.0,
+  "y": 6.0,
+  "width": 9.0,
+  "height": 26.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

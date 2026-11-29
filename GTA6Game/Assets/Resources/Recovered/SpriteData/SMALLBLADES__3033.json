@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::3033",
+ "name": "SMALLBLADES",
+ "textureKey": "sharedassets1.assets::559",
+ "textureFile": "Textures/blobshadow__559.png",
+ "rect": {
+  "x": 365.0,
+  "y": 14.0,
+  "width": 47.0,
+  "height": 88.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

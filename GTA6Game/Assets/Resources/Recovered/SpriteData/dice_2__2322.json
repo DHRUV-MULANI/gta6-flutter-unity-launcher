@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2322",
+ "name": "dice_2",
+ "textureKey": "sharedassets1.assets::296",
+ "textureFile": "Textures/dice_2__296.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 80.0,
+  "height": 80.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

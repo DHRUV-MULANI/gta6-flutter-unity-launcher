@@ -1,0 +1,25 @@
+{
+ "key": "sharedassets2.assets::269",
+ "name": "TeammatePanleAnimation",
+ "legacy": true,
+ "sampleRate": 60.0,
+ "bounds": {
+  "center": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extent": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "positionCurves": 0,
+ "rotationCurves": 0,
+ "scaleCurves": 0,
+ "floatCurves": 1,
+ "eulerCurves": 0,
+ "events": 0,
+ "muscleClipSize": 0
+}

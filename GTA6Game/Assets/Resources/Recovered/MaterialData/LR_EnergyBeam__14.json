@@ -1,0 +1,293 @@
+{
+ "key": "sharedassets2.assets::14",
+ "name": "LR_EnergyBeam",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_AddColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_AuraColor",
+   "value": [
+    0.0,
+    1.2758612632751465,
+    5.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_Color0",
+   "value": [
+    0.0,
+    1.2938551902770996,
+    4.363000392913818,
+    1.0
+   ]
+  },
+  {
+   "name": "_DisotrionColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_DistortionSpeed",
+   "value": [
+    -0.5,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_MainSpeed",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_NoiseDistortionSpeed",
+   "value": [
+    -0.800000011920929,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_NoiseSpeed",
+   "value": [
+    -3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_OuterColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_TintColor",
+   "value": [
+    1.0661766529083252,
+    2.721095561981201,
+    5.000000953674316,
+    1.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_AppearProgress",
+   "value": 0.0
+  },
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DistortionPower",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_DistortionTilling",
+   "value": 0.0
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_Float0",
+   "value": 1.0
+  },
+  {
+   "name": "_Float1",
+   "value": 0.7099999785423279
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_InvFade",
+   "value": 3.0
+  },
+  {
+   "name": "_MaskAdjustPower",
+   "value": 0.10000000149011612
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_NoiseDistortionPower",
+   "value": 0.05000000074505806
+  },
+  {
+   "name": "_NoiseDistortionTilling",
+   "value": 1.0
+  },
+  {
+   "name": "_NoiseOffset",
+   "value": 0.0
+  },
+  {
+   "name": "_NoisePower",
+   "value": 0.07999999821186066
+  },
+  {
+   "name": "_NoiseTilling",
+   "value": 1.899999976158142
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_OpacityPower",
+   "value": 1.0
+  },
+  {
+   "name": "_POW",
+   "value": 4.460000038146973
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  },
+  {
+   "name": "__dirty",
+   "value": 0.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::120",
+   "textureName": "BeamSmall",
+   "file": "Textures/BeamSmall__120.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MaskTex",
+   "key": "sharedassets2.assets::155",
+   "textureName": "spark_07",
+   "file": "Textures/spark_07__155.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_NoiseMap",
+   "key": "sharedassets2.assets::73",
+   "textureName": "NoiseHex",
+   "file": "Textures/NoiseHex__73.png",
+   "offset": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

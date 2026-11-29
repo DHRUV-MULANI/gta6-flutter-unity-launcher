@@ -1,0 +1,7 @@
+{
+  "override_enabled": true,
+  "resume_ad_enabled": true,
+  "resume_ad_chain": ["rewarded", "rewarded_interstitial", "interstitial", "app_open"],
+  "resume_rewarded_every": 1,
+  "resume_ad_cooldown_seconds": 0
+}

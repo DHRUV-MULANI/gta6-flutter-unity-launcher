@@ -1,0 +1,17 @@
+{
+ "key": "d49e78756811bfa4aafb8b6535417991::2",
+ "name": "UIElement8px",
+ "textureKey": "d49e78756811bfa4aafb8b6535417991::1",
+ "textureFile": "Textures/UIElement8px__1.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 8.0,
+  "height": 8.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

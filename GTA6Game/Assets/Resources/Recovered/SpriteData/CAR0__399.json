@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::399",
+ "name": "CAR0",
+ "textureKey": "sharedassets1.assets::559",
+ "textureFile": "Textures/blobshadow__559.png",
+ "rect": {
+  "x": 180.0,
+  "y": 404.0,
+  "width": 60.0,
+  "height": 108.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

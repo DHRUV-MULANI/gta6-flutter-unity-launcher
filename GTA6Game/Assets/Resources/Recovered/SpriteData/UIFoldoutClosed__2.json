@@ -1,0 +1,17 @@
+{
+ "key": "7a0568d5e3330b84687e307992be3030::2",
+ "name": "UIFoldoutClosed",
+ "textureKey": "7a0568d5e3330b84687e307992be3030::1",
+ "textureFile": "Textures/UIFoldoutClosed__1.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 11.0,
+  "height": 11.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

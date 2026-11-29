@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::373",
+ "name": "CriticalHitText",
+ "textureKey": "sharedassets2.assets::128",
+ "textureFile": "Textures/CriticalHitText__128.png",
+ "rect": {
+  "x": 6.076120376586914,
+  "y": 61.03350067138672,
+  "width": 181.84774780273438,
+  "height": 63.92359161376953
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

@@ -1,0 +1,42 @@
+{
+ "key": "sharedassets2.assets::20",
+ "name": "FX_Realistic_ExplosonTypeR",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_TintColor",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    0.501960813999176
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_InvFade",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_MainTex",
+   "key": "sharedassets2.assets::110",
+   "textureName": "FX_Realistic_ExplosonTypeR",
+   "file": "Textures/FX_Realistic_ExplosonTypeR__110.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

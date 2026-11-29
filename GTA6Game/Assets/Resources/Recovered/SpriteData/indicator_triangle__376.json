@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::376",
+ "name": "indicator_triangle",
+ "textureKey": "sharedassets2.assets::132",
+ "textureFile": "Textures/indicator_triangle__132.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 28.0,
+  "height": 24.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

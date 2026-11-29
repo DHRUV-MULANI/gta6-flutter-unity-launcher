@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application label: Android Settings always sees one APK called GTA 6. -->
+    <string name="app_name">GTA 6</string>
+    <string name="game_name">GTA 6</string>
+    <string name="full_game_name">Grand Theft Auto VI</string>
+    <string name="launcher_name">Vice City Launcher</string>
+    <string name="ads_name">Screen Ads</string>
+</resources>

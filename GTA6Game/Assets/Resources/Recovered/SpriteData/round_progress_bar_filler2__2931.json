@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets1.assets::2931",
+ "name": "round_progress_bar_filler2",
+ "textureKey": "sharedassets1.assets::846",
+ "textureFile": "Textures/round_progress_bar_filler2__846.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 32.0,
+  "height": 32.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

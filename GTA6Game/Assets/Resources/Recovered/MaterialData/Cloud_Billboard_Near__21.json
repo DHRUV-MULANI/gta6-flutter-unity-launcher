@@ -1,0 +1,43 @@
+{
+ "key": "sharedassets8.assets::21",
+ "name": "Cloud Billboard Near",
+ "shader": "",
+ "colors": [],
+ "floats": [],
+ "texEnvs": [
+  {
+   "name": "_BumpMap",
+   "key": "sharedassets8.assets::39",
+   "textureName": "cloud_normals",
+   "file": "Textures/cloud_normals__39.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.10000000149011612,
+    0.10000000149011612,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex",
+   "key": "sharedassets8.assets::45",
+   "textureName": "cloud_atlas",
+   "file": "Textures/cloud_atlas__45.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    0.5,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": -1,
+ "keywords": []
+}

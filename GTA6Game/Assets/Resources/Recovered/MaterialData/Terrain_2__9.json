@@ -1,0 +1,223 @@
+{
+ "key": "sharedassets8.assets::9",
+ "name": "Terrain 2",
+ "shader": "",
+ "colors": [
+  {
+   "name": "_Color",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_EmissionColor",
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "_ShadowColor",
+   "value": [
+    0.3803921937942505,
+    0.4431372880935669,
+    0.5725489854812622,
+    1.0
+   ]
+  },
+  {
+   "name": "_Tiling",
+   "value": [
+    200.0,
+    60.0,
+    100.0,
+    100.0
+   ]
+  }
+ ],
+ "floats": [
+  {
+   "name": "_BumpScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Cutoff",
+   "value": 0.5
+  },
+  {
+   "name": "_DetailNormalMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_DinamicShadowMin",
+   "value": 0.4000000059604645
+  },
+  {
+   "name": "_DstBlend",
+   "value": 0.0
+  },
+  {
+   "name": "_EnableLM",
+   "value": 1.0
+  },
+  {
+   "name": "_GlossMapScale",
+   "value": 1.0
+  },
+  {
+   "name": "_Glossiness",
+   "value": 0.5
+  },
+  {
+   "name": "_GlossyReflections",
+   "value": 1.0
+  },
+  {
+   "name": "_Metallic",
+   "value": 0.0
+  },
+  {
+   "name": "_Mode",
+   "value": 0.0
+  },
+  {
+   "name": "_OcclusionStrength",
+   "value": 1.0
+  },
+  {
+   "name": "_Parallax",
+   "value": 0.019999999552965164
+  },
+  {
+   "name": "_ShadowIntensity",
+   "value": 0.5
+  },
+  {
+   "name": "_SmoothnessTextureChannel",
+   "value": 0.0
+  },
+  {
+   "name": "_SpecularHighlights",
+   "value": 1.0
+  },
+  {
+   "name": "_SrcBlend",
+   "value": 1.0
+  },
+  {
+   "name": "_UVSec",
+   "value": 0.0
+  },
+  {
+   "name": "_ZWrite",
+   "value": 1.0
+  }
+ ],
+ "texEnvs": [
+  {
+   "name": "_Control",
+   "key": "sharedassets1.assets::565",
+   "textureName": "Splat5",
+   "file": "Textures/Splat5__565.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_Light",
+   "key": "sharedassets1.assets::365",
+   "textureName": "Terrain_Lightmap",
+   "file": "Textures/Terrain_Lightmap__365.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex0",
+   "key": "sharedassets1.assets::848",
+   "textureName": "TerrainR",
+   "file": "Textures/TerrainR__848.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex1",
+   "key": "sharedassets8.assets::37",
+   "textureName": "TexturesCom_Grass0181_1_seamless_S",
+   "file": "Textures/TexturesCom_Grass0181_1_seamless_S__37.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex2",
+   "key": "sharedassets1.assets::866",
+   "textureName": "UnderG",
+   "file": "Textures/UnderG__866.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "_MainTex3",
+   "key": "sharedassets1.assets::841",
+   "textureName": "1",
+   "file": "Textures/1__841.png",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "renderQueue": 2013,
+ "keywords": [
+  "ENABLE_LM"
+ ]
+}

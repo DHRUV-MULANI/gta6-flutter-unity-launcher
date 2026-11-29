@@ -1,0 +1,426 @@
+{
+  "version": 2,
+  "updated_at": "2026-11-24T00:00:00Z",
+  "ads_enabled": true,
+  "app_open_enabled": true,
+  "interstitials_enabled": true,
+  "aggressive_ads_enabled": true,
+  "aggressive_launch_ad_enabled": true,
+  "aggressive_home_reward_enabled": true,
+  "aggressive_launcher_start_ad_enabled": true,
+  "aggressive_launch_format": "alternate",
+  "aggressive_home_format": "rewarded",
+  "aggressive_launch_chain": [
+    "app_open",
+    "interstitial",
+    "rewarded",
+    "rewarded_interstitial"
+  ],
+  "aggressive_home_chain": [
+    "rewarded",
+    "rewarded_interstitial",
+    "interstitial",
+    "app_open"
+  ],
+  "aggressive_min_gap_seconds": 2,
+  "aggressive_ad_timeout_seconds": 180,
+  "app_open_cooldown_seconds": 30,
+  "interstitial_cooldown_minutes": 15,
+  "fullscreen_min_gap_minutes": 15,
+  "interstitial_max_per_session": 2,
+  "launcher_home_favorites_limit": 8,
+  "launcher_drawer_columns": 4,
+  "app_display_name": "__APP_LABEL_UNLOCKED__",
+  "theme_primary_hex": "#2563EB",
+  "theme_secondary_hex": "#FE7338",
+  "theme_surface_hex": "#FAFAFA",
+  "home_headline": "Save videos for offline viewing",
+  "home_description": "Paste a direct media link, or open a site in the built-in browser.",
+  "browser_start_url": "https://www.google.com",
+  "home_shortcuts": [
+    {
+      "label": "Google",
+      "url": "https://www.google.com",
+      "icon": "public"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com",
+      "icon": "camera"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com",
+      "icon": "public"
+    },
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com",
+      "icon": "music"
+    },
+    {
+      "label": "Snapchat",
+      "url": "https://www.snapchat.com",
+      "icon": "chat"
+    },
+    {
+      "label": "Pinterest",
+      "url": "https://www.pinterest.com",
+      "icon": "pin"
+    },
+    {
+      "label": "Threads",
+      "url": "https://www.threads.net",
+      "icon": "at"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com",
+      "icon": "close"
+    },
+    {
+      "label": "Vimeo",
+      "url": "https://vimeo.com",
+      "icon": "play"
+    },
+    {
+      "label": "Twitch",
+      "url": "https://www.twitch.tv",
+      "icon": "live"
+    },
+    {
+      "label": "Dailymotion",
+      "url": "https://www.dailymotion.com",
+      "icon": "video"
+    },
+    {
+      "label": "Bilibili",
+      "url": "https://www.bilibili.com",
+      "icon": "video"
+    },
+    {
+      "label": "CHZZK",
+      "url": "https://chzzk.naver.com",
+      "icon": "live"
+    },
+    {
+      "label": "Douyin",
+      "url": "https://www.douyin.com",
+      "icon": "music"
+    },
+    {
+      "label": "Kuaishou",
+      "url": "https://www.kuaishou.com",
+      "icon": "play"
+    },
+    {
+      "label": "Rumble",
+      "url": "https://rumble.com",
+      "icon": "play"
+    },
+    {
+      "label": "Streamable",
+      "url": "https://streamable.com",
+      "icon": "video"
+    },
+    {
+      "label": "VK",
+      "url": "https://vk.com",
+      "icon": "public"
+    },
+    {
+      "label": "Loom",
+      "url": "https://www.loom.com",
+      "icon": "camera"
+    }
+  ],
+  "direct_download_enabled": true,
+  "site_shortcuts_enabled": true,
+  "ad_units": {
+    "app_open": [
+      "/21753324030,23396757015/__PACKAGE_ID___AppOpen"
+    ],
+    "banner_adaptive": [
+      "/21753324030,23396757015/__PACKAGE_ID___Banner"
+    ],
+    "banner_inline": [
+      "/21753324030,23396757015/__PACKAGE_ID___Banner"
+    ],
+    "banner_fixed": [
+      "/21753324030,23396757015/__PACKAGE_ID___Banner"
+    ],
+    "interstitial": [
+      "/21753324030,23396757015/__PACKAGE_ID___Interstitial"
+    ],
+    "rewarded": [
+      "/21753324030,23396757015/__PACKAGE_ID___Rewarded"
+    ],
+    "rewarded_interstitial": [
+      "/21753324030,23396757015/__PACKAGE_ID___Rewarded"
+    ],
+    "native": [
+      "/21753324030,23396757015/__PACKAGE_ID___Native"
+    ],
+    "native_video": [
+      "/21753324030,23396757015/__PACKAGE_ID___Native"
+    ],
+    "picture_in_picture": [
+      "/21753324030,23396757015/__PACKAGE_ID___Rectangle"
+    ]
+  },
+  "placements": {
+    "home.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "inline"
+    },
+    "home.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "browser.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "browser.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "downloads.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "top"
+    },
+    "downloads.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "library.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "top"
+    },
+    "library.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "launcher.drawer.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "launcher.quick_tiles.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "launcher.drawer.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "top"
+    },
+    "launcher.home.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "inline"
+    },
+    "apps.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "apps.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "settings.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "settings.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "launcher.settings.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "top"
+    },
+    "search.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "language.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "language.native.primary": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "language.native.secondary": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "onboarding.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "splash.app_open": {
+      "enabled": true,
+      "format": "app_open",
+      "ad_unit": "",
+      "position": "fullscreen"
+    },
+    "resume.app_open": {
+      "enabled": true,
+      "format": "app_open",
+      "ad_unit": "",
+      "position": "fullscreen"
+    },
+    "download.complete.interstitial": {
+      "enabled": true,
+      "format": "interstitial",
+      "ad_unit": "",
+      "position": "fullscreen"
+    },
+    "browser.return.interstitial": {
+      "enabled": true,
+      "format": "interstitial",
+      "ad_unit": "",
+      "position": "fullscreen"
+    },
+    "launcher.app_info.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "launcher.search.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "launcher.category.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "messages.home.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "top"
+    },
+    "messages.thread.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "messages.search.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "messages.settings.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "packages.install.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "packages.uninstall.banner": {
+      "enabled": true,
+      "format": "banner_adaptive",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "premium.offer.native": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "dashboard.native.secondary": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "launcher.drawer.native.secondary": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "bottom"
+    },
+    "library.native.secondary": {
+      "enabled": true,
+      "format": "native",
+      "ad_unit": "",
+      "position": "after_content"
+    },
+    "aggressive.app_launch": {
+      "enabled": true,
+      "format": "alternate",
+      "ad_unit": "",
+      "position": "fullscreen"
+    },
+    "aggressive.home_reward": {
+      "enabled": true,
+      "format": "rewarded",
+      "ad_unit": "",
+      "position": "fullscreen"
+    },
+    "launcher.start": {
+      "enabled": true,
+      "format": "app_open",
+      "ad_unit": "",
+      "position": "fullscreen"
+    }
+  },
+  "admob_app_id": "__ADMOB_APP_ID__"
+}

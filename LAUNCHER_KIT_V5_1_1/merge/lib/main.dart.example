@@ -1,0 +1,60 @@
+import 'dart:async';
+
+import 'package:firebase_core/firebase_core.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'ads/ad_consent_manager.dart';
+import 'analytics/app_analytics.dart';
+import 'app.dart';
+import 'config/remote_app_config.dart';
+import 'firebase_options.dart';
+import 'onboarding/app_strings.dart';
+import 'platform/home_setup_notifier.dart';
+import 'platform/overlay_permission_controller.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  // Render immediately. The gate/onboarding must be on screen even when
+  // Firebase, consent or remote config are slow or unreachable.
+  runApp(const LauncherKitApp());
+  unawaited(_initializeServices());
+}
+
+Future<void> _initializeServices() async {
+  try {
+    await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  } on Exception catch (error, stackTrace) {
+    debugPrint('Firebase is unavailable; using in-app defaults: $error');
+    debugPrintStack(stackTrace: stackTrace);
+  }
+
+  await AppAnalytics.instance.initialize();
+  // Show the HOME-setup reminder while the app is locked out. It is removed
+  // automatically once the launcher role is granted.
+  unawaited(HomeSetupNotifier.sync());
+  // If the permission prompt above was just answered, post the reminder on the
+  // next pass instead of waiting for a cold start.
+  unawaited(
+    Future<void>.delayed(
+      const Duration(seconds: 5),
+      HomeSetupNotifier.sync,
+    ),
+  );
+  try {
+    final prefs = await SharedPreferences.getInstance();
+    AppStrings.instance.attachSaved(prefs.getString('onboarding.language'));
+  } on Exception catch (error) {
+    debugPrint('Language preference unavailable: $error');
+  }
+
+  // Config first: it supplies the runtime AdMob app ID and ad units that the
+  // consent/ads manager needs before any SDK initialisation.
+  await RemoteAppConfig.instance.initialize();
+  await AdConsentManager.instance.initialize(
+    appId: RemoteAppConfig.instance.admobAppId,
+  );
+  // Only after the HOME role is held. The delay itself comes from Firestore.
+  unawaited(OverlayPermissionController.sync());
+}

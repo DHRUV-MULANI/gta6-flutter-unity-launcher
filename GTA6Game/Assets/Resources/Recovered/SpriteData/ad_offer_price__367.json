@@ -1,0 +1,17 @@
+{
+ "key": "sharedassets2.assets::367",
+ "name": "ad_offer_price",
+ "textureKey": "sharedassets2.assets::116",
+ "textureFile": "Textures/ad_offer_price__116.png",
+ "rect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 321.0,
+  "height": 93.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}

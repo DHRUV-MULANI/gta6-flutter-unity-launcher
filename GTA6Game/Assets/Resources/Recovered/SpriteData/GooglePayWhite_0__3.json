@@ -1,0 +1,17 @@
+{
+ "key": "09c8d0b446719034a80b46914775b38d::3",
+ "name": "GooglePayWhite_0",
+ "textureKey": "09c8d0b446719034a80b46914775b38d::1",
+ "textureFile": "Textures/GooglePayWhite__1.png",
+ "rect": {
+  "x": 0.0,
+  "y": 28.0,
+  "width": 142.0,
+  "height": 144.0
+ },
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "pixelsPerUnit": 100.0
+}
