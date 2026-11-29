@@ -289,7 +289,8 @@ class _LauncherScreenState extends State<LauncherScreen>
         detail: 'page=$page',
       );
       setState(() => _homePage = page);
-      unawaited(AppPlatform.playSwipeSound());
+      // Launcher page swipes intentionally stay silent. Android keeps its own
+      // system touch sounds; the custom GTA swipe sound is title-screen only.
       AppAnalytics.instance.setScreen(to, reason: 'launcher_swipe');
       // v5.1.0: swipe ads are owned by the single full-screen controller and
       // configured per trigger in adfarm_ads_override/v510_controls. The old
