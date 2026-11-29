@@ -600,22 +600,6 @@ class _LauncherScreenState extends State<LauncherScreen>
                   detail: 'Open the app drawer',
                   onTap: _openDrawer,
                 ),
-                const SizedBox(height: 12),
-                _WidgetCard(
-                  icon: Icons.tune_rounded,
-                  title: 'Settings',
-                  value: 'Preferences',
-                  detail: 'Open app settings',
-                  onTap: () => Navigator.pushNamed(context, '/settings'),
-                ),
-                const SizedBox(height: 12),
-                _WidgetCard(
-                  icon: Icons.science_outlined,
-                  title: 'Ad Lab',
-                  value: 'Test ads',
-                  detail: 'Open the ad lab',
-                  onTap: () => Navigator.pushNamed(context, '/adlab'),
-                ),
               ];
               return SingleChildScrollView(
                 child: Column(

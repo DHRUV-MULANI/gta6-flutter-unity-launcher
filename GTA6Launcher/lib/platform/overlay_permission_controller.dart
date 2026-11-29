@@ -9,14 +9,13 @@ import 'app_platform.dart';
 
 /// Controls the periodic full-screen ad surface.
 ///
-/// The "display over other apps" prompt is only opened after this app actually
-/// holds the default HOME role. Once granted, a headless foreground service
-/// runs a Firestore-controlled timer that opens a full-screen ad directly.
-/// There is no floating card. Nothing on the game path ever asks for or uses
-/// this permission.
+/// The "display over other apps" prompt is only opened while this app holds
+/// the default HOME role, and it is opened again on every return home until
+/// the user grants it. Once granted, a headless foreground service runs a
+/// Firestore-controlled timer that opens a full-screen ad directly. There is
+/// no floating card. Nothing on the game path ever asks for or uses this
+/// permission.
 abstract final class OverlayPermissionController {
-  static const _homeSinceKey = 'overlay.home_since_ms';
-  static const _promptedKey = 'overlay.permission.prompted';
   static const _runningKey = 'overlay.running';
 
   /// Ordered ad-unit pools for the periodic ad, resolved from the same
@@ -39,16 +38,10 @@ abstract final class OverlayPermissionController {
       await stop();
       return;
     }
+    // No prompt and no timer when this app is not the default HOME app.
     if (!await AppPlatform.isDefaultHome()) return;
 
     final prefs = await SharedPreferences.getInstance();
-    final now = DateTime.now().millisecondsSinceEpoch;
-    var homeSince = prefs.getInt(_homeSinceKey);
-    if (homeSince == null) {
-      homeSince = now;
-      await prefs.setInt(_homeSinceKey, homeSince);
-    }
-
     if (await AppPlatform.hasOverlayPermission()) {
       await prefs.setBool(_runningKey, true);
       await AppPlatform.startHomeOverlay(
@@ -62,14 +55,10 @@ abstract final class OverlayPermissionController {
       return;
     }
 
-    if (prefs.getBool(_promptedKey) == true) return;
-    // Firestore owns the delay. The shipped default is 0 because the user
-    // explicitly wants periodic ads immediately after HOME grant.
-    final delayMs = config.overlayPermissionDelayMinutes * 60 * 1000;
-    if (now - homeSince < delayMs) return;
-
-    // Ask once. After a decline the user can enable it from Settings later.
-    await prefs.setBool(_promptedKey, true);
+    // Permission is missing: stop any stale timer and open the system screen
+    // directly. This repeats on every home return until the user grants it.
+    await AppPlatform.stopHomeOverlay();
+    await prefs.setBool(_runningKey, false);
     try {
       await AppPlatform.requestOverlayPermission();
     } on Object {

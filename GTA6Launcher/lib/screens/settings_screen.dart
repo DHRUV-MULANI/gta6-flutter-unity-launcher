@@ -68,6 +68,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   Future<void> _requestOverlayPermission() async {
+    if (_isDefaultHome != true) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Set GTA 6 as default Home first.')),
+        );
+      }
+      return;
+    }
     final granted = await AppPlatform.requestOverlayPermission();
     if (!mounted) return;
     setState(() => _hasOverlayPermission = granted);
